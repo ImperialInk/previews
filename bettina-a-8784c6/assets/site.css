@@ -288,3 +288,5 @@ h2{font-size:clamp(34px,4.2vw,58px)}
 @media (max-width:560px){.cards-links{grid-template-columns:1fr}.prose blockquote p{font-size:20px}}
 .prose{overflow-wrap:break-word;min-width:0}.prose a{overflow-wrap:anywhere}
 @media (max-width:560px){.prose table{table-layout:fixed;font-size:13.5px}.prose th,.prose td{padding:10px 9px;hyphens:auto}}
+
+.phero .proof{font-size:14px;color:var(--g6);font-weight:500;margin:16px 0 0}.byline{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--mut)}
