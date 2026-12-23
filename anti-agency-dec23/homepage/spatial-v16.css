@@ -296,7 +296,7 @@ a { color: inherit; text-decoration: none; }
   left: -1.5vw;
   right: -1.5vw;
   top: 13vh;
-  z-index: 2;
+  z-index: 4;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -330,7 +330,7 @@ a { color: inherit; text-decoration: none; }
 .hero-giant-type__line {
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: clamp(5.2rem, 13.6vw, 13.2rem);
+  font-size: clamp(4.4rem, 10.4vw, 9.4rem);
   line-height: 0.84;
   letter-spacing: -0.055em;
   text-transform: uppercase;
@@ -349,10 +349,10 @@ a { color: inherit; text-decoration: none; }
    Cuts boldly OVER the giant display letters right through the center-right! */
 .hero-plane--front {
   z-index: 3;
-  width: clamp(480px, 46vw, 720px);
-  height: clamp(340px, 52vh, 520px);
-  right: 8vw;
-  top: 16vh;
+  width: clamp(420px, 38vw, 620px);
+  height: clamp(300px, 46vh, 460px);
+  right: 3vw;
+  top: 18vh;
   border-color: rgba(255, 90, 31, 0.38);
   box-shadow:
     -28px 54px 120px rgba(0, 0, 0, 0.9),
@@ -964,7 +964,10 @@ a { color: inherit; text-decoration: none; }
   width: auto;
   object-fit: contain;
   margin-bottom: 18px;
-  filter: brightness(1.15);
+  padding: 8px 12px;
+  background: #f3eee6;
+  border-radius: 8px;
+  filter: none;
 }
 .proof-metric {
   display: inline-block;
@@ -1414,46 +1417,48 @@ a { color: inherit; text-decoration: none; }
   }
   .hero-3d-world {
     position: relative;
-    height: 318px;
+    height: 360px;
     width: 100%;
     overflow: hidden;
     flex-shrink: 0;
   }
   .hero-giant-type {
-    top: 18px;
-    left: -6px;
-    right: -6px;
-    padding-left: 14px;
+    position: relative;
+    top: 8px;
+    left: 0;
+    right: 0;
+    padding: 8px 16px 0;
     transform: none !important;
     opacity: 1 !important;
+    z-index: 5;
   }
   .hero-giant-type__line {
-    font-size: 4.15rem;
-    line-height: 0.86;
+    font-size: 3.1rem;
+    line-height: 0.88;
   }
-  .hero-giant-type__line--ember { padding-left: 16px; }
+  .hero-giant-type__line--ember { padding-left: 10px; }
   .hero-plane--back {
-    width: 58vw;
-    height: 230px;
-    right: -8vw;
-    top: 8px;
-    transform: perspective(1000px) rotateY(-14deg) rotateX(6deg) rotateZ(2deg) !important;
+    width: 62vw;
+    height: 168px;
+    right: 8px;
+    top: 118px;
+    transform: perspective(1000px) rotateY(-10deg) rotateX(4deg) rotateZ(1deg) !important;
   }
   .hero-plane--ai {
-    width: 48vw;
-    height: 170px;
-    left: 8px;
+    width: 46vw;
+    height: 132px;
+    left: 10px;
     right: auto;
-    top: 150px;
+    top: 214px;
     z-index: 4;
-    transform: perspective(1000px) rotateY(-8deg) rotateX(5deg) rotateZ(-2deg) !important;
+    transform: perspective(1000px) rotateY(-6deg) rotateX(3deg) rotateZ(-1deg) !important;
   }
   .hero-plane--front {
-    width: 78vw;
-    height: 168px;
-    right: 8vw;
-    top: 118px;
-    transform: perspective(1000px) rotateY(-9deg) rotateX(4deg) rotateZ(-2deg) !important;
+    width: 70vw;
+    height: 128px;
+    right: 12px;
+    top: 168px;
+    transform: perspective(1000px) rotateY(-7deg) rotateX(3deg) rotateZ(-1deg) !important;
   }
   .hero-plane__tag {
     bottom: 8px;
