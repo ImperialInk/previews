@@ -85,15 +85,4 @@
   window.addEventListener("resize", update, { passive: true });
   update();
 
-  // Simple non-destructive form feedback for Lead Magnet mockup
-  const form = document.querySelector(".ed-form");
-  if (form) {
-    form.addEventListener("submit", (e) => {
-      e.preventDefault();
-      const btn = form.querySelector("button[type='submit']");
-      if (btn) {
-        btn.textContent = "Check requested — we will send your live walkthrough";
-      }
-    });
-  }
 })();
