@@ -4,7 +4,7 @@
   const town = params.get("town");
   const continuity = document.getElementById("continuity");
   if (continuity && business && town) {
-    continuity.textContent = "Your live check for " + business + " in " + town + " is saved. This page is the decision, not another diagnosis.";
+    continuity.textContent = "You have seen where " + business + " stands in " + town + " on Google and whether AI names you. If you want both fixed before the New Year, the bundle is below.";
   }
   const form = document.getElementById("claim-form");
   const note = document.getElementById("claim-note");
