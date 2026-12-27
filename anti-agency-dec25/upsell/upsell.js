@@ -1,4 +1,4 @@
-/* Step 2 Upsell - Personalize from Step 1 URL params + Clean Claim/Pass states */
+/* Step 2 Upsell — Personalize from Step 1 + Claim/Pass states */
 (() => {
   const params = new URLSearchParams(window.location.search);
   const business = params.get('business');
@@ -7,8 +7,7 @@
   const greeting = document.getElementById('upGreeting');
   const upBusiness = document.getElementById('upBusiness');
   if (business && town && greeting) {
-    greeting.textContent =
-      'Step 2 of 2 · Your free town check for ' + business + ' in ' + town + ' is logged';
+    greeting.textContent = 'Step 2 of 2 · Breakdown queued for ' + business + ' (' + town + ')';
   }
   if (business && upBusiness) {
     upBusiness.value = town ? business + ', ' + town : business;
@@ -40,30 +39,26 @@
     });
   }
 
-  if (form) {
-    form.addEventListener('submit', (e) => {
-      e.preventDefault();
-      errEl.hidden = true;
-      const name = form.name.value.trim();
-      const biz = form.business.value.trim();
-      const email = form.email.value.trim();
+  if (!form) return;
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    errEl.hidden = true;
 
-      if (!name || !biz || !email || !email.includes('@')) {
-        errEl.textContent = 'Please enter your name, business and town, and a valid email address.';
-        errEl.hidden = false;
-        return;
-      }
+    const biz = form.business.value.trim();
+    const phone = form.phone.value.trim();
+    const email = form.email.value.trim();
 
-      claimBox.hidden = true;
-      claimConfirm.hidden = false;
-      claimConfirmText.textContent =
-        'Thank you, ' +
-        name +
-        '. Dominique and August have logged the £850 New Year build for ' +
-        biz +
-        ' and will send your onboarding details to ' +
-        email +
-        '.';
-    });
-  }
+    if (!biz || !phone || !email || !email.includes('@')) {
+      errEl.textContent = 'Please enter your business & town, phone or WhatsApp, and a valid email.';
+      errEl.hidden = false;
+      return;
+    }
+
+    claimBox.hidden = true;
+    passConfirm.hidden = true;
+    claimConfirm.hidden = false;
+    claimConfirmText.textContent =
+      'Dominique and August have logged your £850 New Year bundle request for ' +
+      biz + ' and will confirm town availability via ' + phone + ' / ' + email + '.';
+  });
 })();

@@ -1,6 +1,5 @@
-/* Page 3 VSL - Interactive Chapter Index + Single-Step-at-a-Time 4-Step Qualification Wizard */
+/* Direct-Sales VSL (£850 New Year Bundle) — Chapter Preview + 4-Step Qualification Wizard */
 (() => {
-  // 1. Briefing Stage Chapter Controls
   const chapBtns = Array.from(document.querySelectorAll('.vsl-chap'));
   const activeLabel = document.getElementById('vslActiveChapter');
   const progressFill = document.getElementById('vslProgressFill');
@@ -17,15 +16,10 @@
     }
   }
 
-  chapBtns.forEach((btn, idx) => {
-    btn.addEventListener('click', () => selectChapter(idx));
-  });
+  chapBtns.forEach((btn, idx) => btn.addEventListener('click', () => selectChapter(idx)));
+  if (playBtn) playBtn.addEventListener('click', () => selectChapter(chapIdx + 1));
 
-  if (playBtn) {
-    playBtn.addEventListener('click', () => selectChapter(chapIdx + 1));
-  }
-
-  // 2. Single-Step-at-a-Time 4-Step Qualification Wizard
+  // 4-step qualification wizard
   const form = document.getElementById('vslQualifyForm');
   const steps = Array.from(document.querySelectorAll('[data-wiz-step]'));
   const stepLabel = document.getElementById('wizStepLabel');
@@ -36,80 +30,65 @@
   const submitBtn = document.getElementById('wizSubmit');
   const doneBox = document.getElementById('wizDone');
   const doneText = document.getElementById('wizDoneText');
-
-  if (!form || !steps.length) return;
-  let currentStep = 1;
+  let stepIdx = 0;
 
   function renderStep() {
+    steps.forEach((s, i) => { s.hidden = i !== stepIdx; });
+    stepLabel.textContent = 'Question ' + (stepIdx + 1) + ' of ' + steps.length;
+    wizProgress.style.width = ((stepIdx + 1) / steps.length) * 100 + '%';
+    backBtn.hidden = stepIdx === 0;
+    nextBtn.hidden = stepIdx === steps.length - 1;
+    submitBtn.hidden = stepIdx !== steps.length - 1;
     errEl.hidden = true;
-    steps.forEach((el) => {
-      el.hidden = Number(el.getAttribute('data-wiz-step')) !== currentStep;
-    });
-    stepLabel.textContent = 'Question ' + currentStep + ' of ' + steps.length;
-    wizProgress.style.width = (currentStep / steps.length) * 100 + '%';
-    backBtn.hidden = currentStep === 1;
-    nextBtn.hidden = currentStep === steps.length;
-    submitBtn.hidden = currentStep !== steps.length;
   }
 
-  function validateStep(step) {
-    if (step === 1) {
-      if (!form.trade.value.trim() || !form.town.value.trim()) {
-        errEl.textContent = 'Please enter both your main trade and target town.';
+  function validateStep() {
+    const inputs = Array.from(steps[stepIdx].querySelectorAll('input[required]'));
+    for (const inp of inputs) {
+      const val = inp.value.trim();
+      if (!val || (inp.type === 'email' && !val.includes('@'))) {
+        errEl.textContent = 'Please complete this field before continuing.';
         errEl.hidden = false;
-        return false;
-      }
-    }
-    if (step === 2 && !form.currentSpend.value) {
-      errEl.textContent = 'Please pick the option that best matches how you get enquiries now.';
-      errEl.hidden = false;
-      return false;
-    }
-    if (step === 3 && !form.teamSize.value) {
-      errEl.textContent = 'Please select your current team size.';
-      errEl.hidden = false;
-      return false;
-    }
-    if (step === 4) {
-      if (!form.name.value.trim() || !form.business.value.trim() || !form.email.value.includes('@')) {
-        errEl.textContent = 'Please enter your name, business name, and a valid email address.';
-        errEl.hidden = false;
+        inp.focus();
         return false;
       }
     }
     return true;
   }
 
-  nextBtn.addEventListener('click', () => {
-    if (!validateStep(currentStep)) return;
-    currentStep = Math.min(steps.length, currentStep + 1);
-    renderStep();
-  });
+  if (nextBtn) {
+    nextBtn.addEventListener('click', () => {
+      if (!validateStep()) return;
+      stepIdx = Math.min(stepIdx + 1, steps.length - 1);
+      renderStep();
+    });
+  }
 
-  backBtn.addEventListener('click', () => {
-    currentStep = Math.max(1, currentStep - 1);
-    renderStep();
-  });
+  if (backBtn) {
+    backBtn.addEventListener('click', () => {
+      stepIdx = Math.max(stepIdx - 1, 0);
+      renderStep();
+    });
+  }
 
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    if (!validateStep(4)) return;
-    form.hidden = true;
-    document.querySelector('.vsl-wizard__bar').hidden = true;
-    doneBox.hidden = false;
-    doneText.textContent =
-      'Thank you, ' +
-      form.name.value.trim() +
-      '. Dominique and August will review ' +
-      form.business.value.trim() +
-      ' for ' +
-      form.trade.value.trim() +
-      ' in ' +
-      form.town.value.trim() +
-      ' and send your call times to ' +
-      form.email.value.trim() +
-      '.';
-  });
+  if (form) {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (!validateStep()) return;
+      const trade = form.trade.value.trim();
+      const town = form.town.value.trim();
+      const biz = form.business.value.trim();
+      const phone = form.phone.value.trim();
+      const email = form.email.value.trim();
+
+      form.hidden = true;
+      doneBox.hidden = false;
+      doneText.textContent =
+        'Dominique and August are checking if ' + trade + ' in ' + town +
+        ' is open for the £850 New Year bundle and will reach out to ' +
+        biz + ' (' + phone + ' / ' + email + ').';
+    });
+  }
 
   renderStep();
 })();
