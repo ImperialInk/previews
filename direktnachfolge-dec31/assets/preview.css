@@ -665,3 +665,6 @@ h2,.sec-head h2,.steps-sticky h2,.close h2,.tri h3,.step .tag{margin-top:16px}
 /* revision 8g: treuhand closing headline stays within three lines at 320px, same words */
 .h2-m{display:none}
 @media (max-width:360px){.close .h2-d{display:none}.close .h2-m{display:inline}}
+
+/* revision 9: remove the stray red block beside the divider */
+.hero .plate-next::before,.hero .scene::before,.scene::before,.plate-next::before{content:none!important;display:none!important}
