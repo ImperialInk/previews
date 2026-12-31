@@ -147,10 +147,15 @@
       </div>
 
       <div class="calc-result" aria-live="polite">
-        <span class="badge" data-out-badge></span>
-        <h3 data-out-title></h3>
-        <p data-out-desc></p>
+        
+        <p class="res-cap" data-out-cap></p>
+        <p class="res-range" data-out-range></p>
+        <p class="res-one" data-out-one></p>
+        
 
+        <details class="res-details"><summary>Details zur Übergabe</summary>
+        <div class="result-block"><div class="result-label">Ihr Weg</div><span class="badge" data-out-badge></span><h3 data-out-title></h3>
+        <p data-out-desc></p></div>
         <div class="result-block">
           <div class="result-label">Realistischer Zeitrahmen</div>
           <p data-out-timeline></p>
@@ -171,14 +176,15 @@
           <div class="result-label">Digitales &amp; operatives Potenzial nach der Übergabe</div>
           <ul class="result-list" data-out-upside></ul>
         </div>
+        <p class="res-alt"><button type="button" class="btn btn-secondary" data-prefill-cta data-channel="phone" data-target-url="#nda-anfrage">
+              Kurzer Rückruf (15 Min., NDA)
+            </button></p>
+        </details>
         <div class="calc-next-step">
           <div class="result-label">Diese Auswertung vertraulich erhalten (optional)</div>
           <div>
             <button type="button" class="btn btn-primary" data-prefill-cta data-channel="email" data-target-url="#nda-anfrage">
               Ergebnis per E-Mail (mit NDA)
-            </button>
-            <button type="button" class="btn btn-secondary" data-prefill-cta data-channel="phone" data-target-url="#nda-anfrage">
-              Kurzer Rückruf (15 Min., NDA)
             </button>
           </div>
           <p>Bleibt vollständig anonym, bis Sie das Formular absenden. CHF 0 Maklergebühr.</p>

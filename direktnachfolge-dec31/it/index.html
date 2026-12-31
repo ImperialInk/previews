@@ -147,10 +147,15 @@
       </div>
 
       <div class="calc-result" aria-live="polite">
-        <span class="badge" data-out-badge></span>
-        <h3 data-out-title></h3>
-        <p data-out-desc></p>
+        
+        <p class="res-cap" data-out-cap></p>
+        <p class="res-range" data-out-range></p>
+        <p class="res-one" data-out-one></p>
+        
 
+        <details class="res-details"><summary>Dettagli sul passaggio</summary>
+        <div class="result-block"><div class="result-label">Il Suo percorso</div><span class="badge" data-out-badge></span><h3 data-out-title></h3>
+        <p data-out-desc></p></div>
         <div class="result-block">
           <div class="result-label">Tempistica realistica</div>
           <p data-out-timeline></p>
@@ -171,14 +176,15 @@
           <div class="result-label">Potenziale operativo e digitale post-passaggio</div>
           <ul class="result-list" data-out-upside></ul>
         </div>
+        <p class="res-alt"><button type="button" class="btn btn-secondary" data-prefill-cta data-channel="phone" data-target-url="#nda-anfrage">
+              Breve chiamata (15 min, NDA)
+            </button></p>
+        </details>
         <div class="calc-next-step">
           <div class="result-label">Ricevere questa valutazione in modo riservato (facoltativo)</div>
           <div>
             <button type="button" class="btn btn-primary" data-prefill-cta data-channel="email" data-target-url="#nda-anfrage">
               Invia via e-mail (con NDA)
-            </button>
-            <button type="button" class="btn btn-secondary" data-prefill-cta data-channel="phone" data-target-url="#nda-anfrage">
-              Breve chiamata (15 min, NDA)
             </button>
           </div>
           <p>Resta anonimo finché non decide di inviare il modulo. CHF 0 di commissioni.</p>

@@ -3,6 +3,11 @@
 
   const COPY = {
     de: {
+      short_cap: "bis zur Unterschrift",
+      short_range_a: "6–12 Wochen",
+      short_range_b: "3–6 Monate",
+      short_one_a: "Ein Teil des Kaufpreises wird bei der Übergabe bezahlt, der Rest über 24 bis 48 Monate aus dem laufenden Geschäft.",
+      short_one_b: "Ein Teil des Kaufpreises bleibt als Darlehen bei Ihnen, den Rest finanziert eine Bank.",
       trackA_badge: "Direkte Übergabe",
       trackA_title: "Direkte Übergabe mit Zahlung in Etappen",
       trackA_desc: "Für einen Betrieb dieser Grösse ist eine direkte Übergabe ohne langes Bankverfahren der schnellste und verlässlichste Weg. Ein Teil des Kaufpreises wird bei der Übergabe bezahlt, der Rest über 24 bis 48 Monate aus dem laufenden Geschäft, als Darlehen von Ihnen oder abhängig vom Ergebnis.",
@@ -42,6 +47,11 @@
       summaryPrefixPhone: "Rechner-Auswertung (gewünschter Weg: kurzer Rückruf 15 Min. nach NDA)"
     },
     it: {
+      short_cap: "fino alla firma",
+      short_range_a: "6–12 settimane",
+      short_range_b: "3–6 mesi",
+      short_one_a: "Una parte del prezzo viene pagata al passaggio, il resto in 24–48 mesi con quanto produce l'attività.",
+      short_one_b: "Una parte del prezzo resta presso di Lei come prestito, il resto lo finanzia una banca.",
       trackA_badge: "Passaggio diretto",
       trackA_title: "Passaggio diretto con pagamento a tappe",
       trackA_desc: "Per un'impresa di queste dimensioni, un passaggio diretto senza lunghe procedure bancarie è la via più rapida e sicura. Una parte del prezzo viene pagata al passaggio, il resto in 24–48 mesi con quanto produce l'attività, come prestito da parte Sua o in base ai risultati.",
@@ -81,6 +91,11 @@
       summaryPrefixPhone: "Riepilogo calcolatore (canale richiesto: breve telefonata 15 min dopo NDA)"
     },
     en: {
+      short_cap: "to signing",
+      short_range_a: "6–12 weeks",
+      short_range_b: "3–6 months",
+      short_one_a: "Part of the price is paid at handover, and the rest over 24 to 48 months from what the business earns.",
+      short_one_b: "Part of the price stays with you as a loan, and a bank finances the rest.",
       trackA_badge: "Direct handover",
       trackA_title: "Direct handover with payment in stages",
       trackA_desc: "For a business of this size, a direct handover without a long bank process is usually the fastest and most reliable way. Part of the price is paid at handover, and the rest over 24 to 48 months from what the business earns, as a loan from you or tied to results.",
@@ -143,7 +158,10 @@
       tax: root.querySelector("[data-out-tax]"),
       bg: root.querySelector("[data-out-bg]"),
       val: root.querySelector("[data-out-val]"),
-      upside: root.querySelector("[data-out-upside]")
+      upside: root.querySelector("[data-out-upside]"),
+      range: root.querySelector("[data-out-range]"),
+      cap: root.querySelector("[data-out-cap]"),
+      one: root.querySelector("[data-out-one]")
     };
 
     const prefillBtns = root.querySelectorAll("[data-prefill-cta]");
@@ -166,6 +184,11 @@
       out.val.textContent = t.val_note;
 
       const items = t["upside_" + digital] || t.upside_old;
+      if (out.range) {
+        out.range.textContent = isTrackA ? t.short_range_a : t.short_range_b;
+        out.cap.textContent = t.short_cap;
+        out.one.textContent = isTrackA ? t.short_one_a : t.short_one_b;
+      }
       out.upside.innerHTML = items.map(function (line) {
         return "<li>" + line + "</li>";
       }).join("");

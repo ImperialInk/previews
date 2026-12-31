@@ -22,10 +22,10 @@
       var r = stage.getBoundingClientRect();
       var p = clamp((vh - r.top)/(vh + r.height),0,1); // 0..1 through viewport
       var y = -14 + p*16; var x = 6 - p*8;
-      stage.style.transform = "rotateY("+y.toFixed(2)+"deg) rotateX("+x.toFixed(2)+"deg)";
+      stage.style.transform = "none";
       var owner = stage.querySelector(".plate-owner"), next = stage.querySelector(".plate-next");
-      if (owner) owner.style.transform = "translateZ(0) translateY(" + ((p-.5)*-26).toFixed(1) + "px)";
-      if (next) next.style.transform = "translateZ(90px) translateY(" + ((p-.5)*26).toFixed(1) + "px)";
+      if (owner) owner.style.transform = "none";
+      if (next) next.style.transform = "none";
     }
     steps.forEach(function(s){
       var r = s.getBoundingClientRect();

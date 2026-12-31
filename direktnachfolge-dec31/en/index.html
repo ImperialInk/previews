@@ -93,7 +93,7 @@
         <div class="form-group">
           <label for="calc_industry_en">Industry / Sector</label>
           <select id="calc_industry_en" name="calc_industry">
-            <option value="gartenbau">Landscaping & Garden Construction</option>
+            <option value="gartenbau">Landscaping &amp; Gardens</option>
             <option value="elektro-hlk">Electrical, Plumbing & HVAC</option>
             <option value="schreinerei">Carpentry, Woodwork & Metalwork</option>
             <option value="malerei">Painting & Plastering</option>
@@ -105,7 +105,7 @@
         <div class="form-group">
           <label for="calc_legal_en">Legal Form</label>
           <select id="calc_legal_en" name="calc_legal">
-            <option value="Einzelfirma">Sole Proprietorship (Einzelfirma)</option>
+            <option value="Einzelfirma">Sole proprietorship</option>
             <option value="GmbH">GmbH</option>
             <option value="AG">AG</option>
           </select>
@@ -147,10 +147,15 @@
       </div>
 
       <div class="calc-result" aria-live="polite">
-        <span class="badge" data-out-badge></span>
-        <h3 data-out-title></h3>
-        <p data-out-desc></p>
+        
+        <p class="res-cap" data-out-cap></p>
+        <p class="res-range" data-out-range></p>
+        <p class="res-one" data-out-one></p>
+        
 
+        <details class="res-details"><summary>Details of the handover</summary>
+        <div class="result-block"><div class="result-label">Your route</div><span class="badge" data-out-badge></span><h3 data-out-title></h3>
+        <p data-out-desc></p></div>
         <div class="result-block">
           <div class="result-label">Realistic Swiss Timeline</div>
           <p data-out-timeline></p>
@@ -171,14 +176,15 @@
           <div class="result-label">Digital and operational potential after the handover</div>
           <ul class="result-list" data-out-upside></ul>
         </div>
+        <p class="res-alt"><button type="button" class="btn btn-secondary" data-prefill-cta data-channel="phone" data-target-url="#nda-anfrage">
+              Short 15-min call (with NDA)
+            </button></p>
+        </details>
         <div class="calc-next-step">
           <div class="result-label">Receive this assessment confidentially (optional)</div>
           <div>
             <button type="button" class="btn btn-primary" data-prefill-cta data-channel="email" data-target-url="#nda-anfrage">
               Send by email (with NDA)
-            </button>
-            <button type="button" class="btn btn-secondary" data-prefill-cta data-channel="phone" data-target-url="#nda-anfrage">
-              Short 15-min call (with NDA)
             </button>
           </div>
           <p>Stays anonymous until you submit the form below. CHF 0 broker fee.</p>
@@ -240,7 +246,7 @@
       <div class="form-group">
         <label for="nda_industry">Industry / Sector</label>
         <select id="nda_industry" name="industry">
-          <option value="gartenbau">Landscaping & Garden Construction</option>
+          <option value="gartenbau">Landscaping &amp; Gardens</option>
           <option value="elektro-hlk">Electrical, Plumbing & HVAC</option>
           <option value="schreinerei">Carpentry & Metalwork</option>
           <option value="malerei">Painting & Plastering</option>
@@ -253,7 +259,7 @@
       <div class="form-group">
         <label for="nda_legal">Legal Form</label>
         <select id="nda_legal" name="legal_form">
-          <option value="Einzelfirma">Sole Proprietorship (Einzelfirma)</option>
+          <option value="Einzelfirma">Sole proprietorship</option>
           <option value="GmbH">GmbH</option>
           <option value="AG">AG</option>
         </select>
