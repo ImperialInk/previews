@@ -672,3 +672,4 @@ h2,.sec-head h2,.steps-sticky h2,.close h2,.tri h3,.step .tag{margin-top:16px}
 /* benefits headline: SEO H1 in eyebrow, human headline as styled p */
 .hero .big{font-family:var(--serif);font-weight:420;font-variation-settings:"opsz" 144,"SOFT" 30}
 .hero h1.eyebrow{font-family:var(--sans);font-variation-settings:normal;line-height:1.5;margin:0}
+.plate ul li:only-child{grid-column:1/-1}
