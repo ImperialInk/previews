@@ -64,8 +64,8 @@ em{font-style:italic}
   radial-gradient(700px 500px at 0% 100%,rgba(168,130,74,.14),transparent 60%);z-index:-2}
 .hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line-dark) 1px,transparent 1px),linear-gradient(90deg,var(--line-dark) 1px,transparent 1px);background-size:88px 88px;opacity:.35;mask-image:radial-gradient(ellipse at 70% 40%,#000 20%,transparent 75%);z-index:-1}
 .hero-in{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center;min-height:calc(100vh - 74px);padding:64px 0 72px}
-.hero h1.big{font-size:clamp(2.9rem,5.4vw,5.1rem);line-height:.98;letter-spacing:-.03em;margin:22px 0 26px;color:var(--cream)}
-.hero h1.big em{color:#e8704f;font-weight:380}
+.hero .big{font-size:clamp(2.9rem,5.4vw,5.1rem);line-height:.98;letter-spacing:-.03em;margin:22px 0 26px;color:var(--cream)}
+.hero .big em{color:#e8704f;font-weight:380}
 .hero .lead{font-size:1.18rem;line-height:1.6;color:#d9d0c2;max-width:36em}
 .hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
 .hero .btn-ghost{border-color:rgba(243,238,230,.4);color:var(--cream)}
@@ -278,7 +278,7 @@ textarea{min-height:110px;resize:vertical}
   .hdr-in{height:64px}
   .brand{font-size:1.08rem}
   .nav .cta-link{display:none}
-  .hero h1.big{font-size:2.75rem}
+  .hero .big{font-size:2.75rem}
   .hero .lead{font-size:1.05rem}
   .hero-ctas .btn{width:100%}
   .scene{height:380px}
@@ -509,7 +509,7 @@ select,input[type=text],input[type=email],input[type=tel],textarea{background:#f
 
 /* typography scale */
 body{font-size:1.0625rem;line-height:1.65}
-.hero h1.big{font-size:clamp(3.25rem,5.8vw,5.6rem);line-height:1;letter-spacing:-.03em}
+.hero .big{font-size:clamp(3.25rem,5.8vw,5.6rem);line-height:1;letter-spacing:-.03em}
 h2,.close h2{font-size:clamp(2rem,4vw,3.25rem);line-height:1.05}
 .eyebrow{font-size:.75rem;letter-spacing:.28em;font-weight:500}
 .nav{letter-spacing:.22em}
@@ -530,7 +530,7 @@ select:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px soli
 
 /* spacing on the 8px scale */
 .nav{gap:32px}
-.hero h1.big{margin:24px 0 24px}
+.hero .big{margin:24px 0 24px}
 .hero-ctas{gap:16px;margin-top:32px}
 .hero-copy .hero-ctas{padding-top:24px}
 .trust-row,.trust-note{margin-top:32px}
@@ -573,7 +573,7 @@ label{margin-bottom:8px}
   .step .n{left:auto;top:auto}
 }
 @media (max-width:600px){
-  .hero h1.big{font-size:2.75rem}
+  .hero .big{font-size:2.75rem}
   .btn{padding:18px 24px;letter-spacing:.1em}
   .compare td{padding:4px 0}
 }
@@ -604,27 +604,27 @@ label{margin-bottom:8px}
   .ftr-grid{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1fr)}
 }
 @media (max-width:360px){.nav .langs{letter-spacing:.02em}.langs a{padding:6px 6px}.brand span:last-child{font-size:.98rem}}
-.page-treu .hero h1.big{font-size:clamp(2.6rem,4.6vw,4.3rem)}
+.page-treu .hero .big{font-size:clamp(2.6rem,4.6vw,4.3rem)}
 
 /* revision 8d: tilt never widens the page; headlines stay within three lines on small phones */
 .tilt-wrap{overflow-x:clip}
-@media (max-width:420px){.page-treu .hero h1.big{font-size:2.3rem}}
+@media (max-width:420px){.page-treu .hero .big{font-size:2.3rem}}
 @media (max-width:360px){
-  .hero h1.big{font-size:2.3rem}
+  .hero .big{font-size:2.3rem}
   h2,.close h2{font-size:1.8rem}
-  .page-treu .hero h1.big{font-size:2rem}
+  .page-treu .hero .big{font-size:2rem}
 }
 /* revision 8e: treuhand headline keeps three readable lines on phones by moving the breaks, same words */
 .h1-m{display:none}
 @media (max-width:420px){
-  .page-treu .hero h1.big{font-size:2rem}
-  .page-treu .hero h1.big{font-size:2rem}
+  .page-treu .hero .big{font-size:2rem}
+  .page-treu .hero .big{font-size:2rem}
   
   
 }
 @media (max-width:420px){}
-@media (max-width:420px){.page-treu .hero h1.big{font-size:1.75rem}}
-@media (max-width:360px){.page-treu .hero h1.big{font-size:1.375rem}}
+@media (max-width:420px){.page-treu .hero .big{font-size:1.75rem}}
+@media (max-width:360px){.page-treu .hero .big{font-size:1.375rem}}
 /* revision 8f: remaining off-scale gaps onto the 8px scale */
 h2,.sec-head h2,.steps-sticky h2,.close h2,.tri h3,.step .tag{margin-top:16px}
 .quote-src,.eyebrow + h1{margin-top:24px}
@@ -668,3 +668,7 @@ h2,.sec-head h2,.steps-sticky h2,.close h2,.tri h3,.step .tag{margin-top:16px}
 
 /* revision 9: remove the stray red block beside the divider */
 .hero .plate-next::before,.hero .scene::before,.scene::before,.plate-next::before{content:none!important;display:none!important}
+
+/* benefits headline: SEO H1 in eyebrow, human headline as styled p */
+.hero .big{font-family:var(--serif);font-weight:420;font-variation-settings:"opsz" 144,"SOFT" 30}
+.hero h1.eyebrow{font-family:var(--sans);font-variation-settings:normal;line-height:1.5;margin:0}
