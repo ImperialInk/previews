@@ -1,518 +1,359 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-GB">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The anti-agency | Stop asking the people who sell ads if you need more ads</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230b0a09%27/%3E%3Ccircle cx=%2732%27 cy=%2732%27 r=%2716%27 fill=%27%23ff5a1f%27/%3E%3C/svg%3E" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Anti-Agency | Marketing From First Search to Sale</title>
+  <meta name="description" content="Two founders and three specialist businesses following your buyer from the first search to the sale, fixing the one leak where good buyers give up." />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0a09'/%3E%3Ccircle cx='32' cy='32' r='16' fill='%23ff5a1f'/%3E%3C/svg%3E" />
   <link rel="stylesheet" href="../assets/fonts/fonts.css" />
-  <link rel="stylesheet" href="../engine/aa-motion.css" />
+  <link rel="stylesheet" href="../engine/aa-warm.css" />
   <link rel="stylesheet" href="homepage.css" />
 </head>
-<body>
-  <header class="aa-header">
-    <div class="container aa-header__inner">
-      <a class="aa-brand" href="#top"><span class="aa-brand__dot"></span>The anti-agency</a>
-      <nav class="aa-nav" aria-label="Main navigation">
-        <a href="#why-us">Why us</a>
-        <a href="#who-we-are">Who we are</a>
-        <a href="#results">Results</a>
+<body id="top">
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top"><span class="brand-dot" aria-hidden="true"></span>The Anti-Agency</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#the-leak">Where buyers leave</a>
+        <a href="#founders">Two founders</a>
+        <a href="#results">Real work</a>
         <a href="#how-you-pay">How you pay</a>
-        <a href="#contact">Contact</a>
+        <a href="#contact">Talk to us</a>
       </nav>
-      <div class="aa-header__right">
-        <a class="btn btn--primary btn--sm aa-header__cta" href="#contact">Get a free first look &rarr;</a>
-        <button class="aa-menu-btn" type="button" aria-label="Open menu" aria-expanded="false" data-menu-btn>
-          <span></span><span></span>
-        </button>
-      </div>
+      <a class="btn btn-primary btn-sm" href="#contact">Get a free first look &rarr;</a>
     </div>
   </header>
 
-  <div class="aa-drawer" data-drawer>
-    <a href="#why-us">Why us</a>
-    <a href="#who-we-are">Who we are</a>
-    <a href="#results">Results</a>
-    <a href="#how-you-pay">How you pay</a>
-    <a href="#contact">Get a free first look &rarr;</a>
-  </div>
-
-  <aside class="chapter-rail" aria-hidden="true">
-    <span class="chapter-rail__num" data-rail-num>01 / 10</span>
-    <span class="chapter-rail__bar"><span class="chapter-rail__fill"></span></span>
-  </aside>
-
-  <main id="top">
-    <!-- 1. HERO · Original Connected Map Film + T1 Camera Push-In + T2 Fly-Through Exit -->
-    <section class="scene-track hp-hero" data-scene data-chapter>
-      <div class="scene-stage">
-        <figure class="hp-hero__film" aria-hidden="true">
-          <video class="hp-hero__video" autoplay muted loop playsinline preload="auto" poster="../assets/video/connected-map-v2.webp">
-            <source src="../assets/video/connected-map-v2.mp4" type="video/mp4" />
-          </video>
-        </figure>
-        <div class="hp-hero__shade" aria-hidden="true"></div>
-        <div class="warm-glow hp-hero__glow" aria-hidden="true"></div>
-        <div class="giant-word giant-word--accent hp-hero__giant" aria-hidden="true">THE ANTI-AGENCY</div>
-
-        <div class="scene-world">
-          <div class="container hp-hero__grid">
-            <div class="hp-hero__copy">
-              <p class="eyebrow">The anti-agency &middot; From the first search to the sale</p>
-              <h1 class="h1">Stop asking the people who sell ads if you need more ads</h1>
-              <p class="lead">
-                A conventional agency gets paid for the one service it sells, so it always diagnoses that problem. We follow your buyer from the first search to the sale, find the one spot where they give up, fix only that, and tie payment to a result you can see.
-              </p>
-              <div class="hp-hero__actions">
-                <a class="btn btn--primary" href="#contact">Get a free first look &rarr;</a>
-                <a class="btn btn--ghost" href="#why-us">See where buyers give up &darr;</a>
-              </div>
-              <p class="hp-hero__note">Free 20-minute video call with a founder. You get a straight answer, even if that answer is not to hire us.</p>
-            </div>
-          </div>
+  <main>
+    <!-- HERO: Original real craft video, warm Nightshift hearth, no founder photo, no Maps/ChatGPT screenshots -->
+    <section class="hp-hero band-dark">
+      <div class="hp-hero-media" aria-hidden="true">
+        <video autoplay muted loop playsinline poster="../assets/video/carpentry-poster.jpg">
+          <source src="../assets/video/carpentry-960.mp4" type="video/mp4" />
+        </video>
+        <div class="hp-hero-scrim"></div>
+      </div>
+      <div class="wrap hp-hero-inner">
+        <div class="hp-hero-copy">
+        <h1 class="kicker-h1">The Anti-Agency &middot; From First Search to Sale</h1>
+        <p class="display-h1">Stop asking the people<br>who sell ads if you<br>need <em>more ads.</em></p>
+        <div class="hairline" aria-hidden="true"></div>
+        <p class="lead">A conventional agency gets paid for the one service it sells, so it always blames that part of your business. We follow your buyer from the first search to the sale and find the exact spot where they give up. Then we fix that one leak and tie our pay to a result you can see.</p>
+        <div class="hp-hero-actions">
+          <a class="btn btn-primary" href="#contact">Get a free first look &rarr;</a>
+          <a class="btn btn-ghost-dark" href="#the-leak">See where buyers give up &darr;</a>
+        </div>
+        <p class="hp-hero-note">20 minutes on video with Dominique or August. You get a straight answer, even if the honest answer is not to hire us.</p>
         </div>
       </div>
+      <span class="edge-label" aria-hidden="true">01 / FIRST SEARCH TO SALE</span>
     </section>
 
-    <!-- ROLLING MARQUEE · strengths that set The anti-agency apart -->
-    <div class="hp-ticker" role="region" aria-label="What sets The anti-agency apart">
-      <div class="hp-ticker__track">
-        <div class="hp-ticker__group">
-          <span>Founders do the work</span><span class="hp-ticker__sep">&#10022;</span>
-          <span>We can turn the job down</span><span class="hp-ticker__sep">&#10022;</span>
-          <span>Pay follows the result</span><span class="hp-ticker__sep">&#10022;</span>
-          <span>No tie-in contract running in the background</span><span class="hp-ticker__sep">&#10022;</span>
-          <span>The whole path from the first search to the sale</span><span class="hp-ticker__sep">&#10022;</span>
-          <span>A straight answer first, even if that answer is not to hire us</span><span class="hp-ticker__sep">&#10022;</span>
-        </div>
-        <div class="hp-ticker__group" aria-hidden="true">
-          <span>Founders do the work</span><span class="hp-ticker__sep">&#10022;</span>
-          <span>We can turn the job down</span><span class="hp-ticker__sep">&#10022;</span>
-          <span>Pay follows the result</span><span class="hp-ticker__sep">&#10022;</span>
-          <span>No tie-in contract running in the background</span><span class="hp-ticker__sep">&#10022;</span>
-          <span>The whole path from the first search to the sale</span><span class="hp-ticker__sep">&#10022;</span>
-          <span>A straight answer first, even if that answer is not to hire us</span><span class="hp-ticker__sep">&#10022;</span>
-        </div>
+    <!-- MARQUEE: Differentiating strengths, not features -->
+    <div class="hp-marquee" aria-label="How we work differently">
+      <div class="hp-marquee-track">
+        <span>Two founders, zero junior handoffs</span>
+        <span>Paid on visible results</span>
+        <span>No tie-in contract running in the background</span>
+        <span>Three specialist businesses at one table</span>
+        <span>One leak fixed at a time</span>
+        <span>Straight answers before you spend a penny</span>
+        <span>Two founders, zero junior handoffs</span>
+        <span>Paid on visible results</span>
+        <span>No tie-in contract running in the background</span>
+        <span>Three specialist businesses at one table</span>
+        <span>One leak fixed at a time</span>
+        <span>Straight answers before you spend a penny</span>
       </div>
     </div>
 
-    <!-- 2. WHY US · T3 Exploded Layer Separation -->
-    <section id="why-us" class="scene-track hp-why" data-scene data-chapter>
-      <div class="scene-stage">
-        <div class="warm-glow hp-why__glow" aria-hidden="true"></div>
-        <div class="scene-world">
-          <div class="container hp-why__grid">
+    <!-- 01: THE LEAK (Warm Cream Paper) -->
+    <section id="the-leak" class="band-paper sec-pad">
+      <div class="wrap hp-leak-grid">
+        <div class="reveal">
+          <div class="sec-meta">
+            <span class="sec-num">01</span>
+            <p class="kicker">Why agencies keep missing the point</p>
+          </div>
+          <h2 class="display-h2">Never ask a barber<br>if you need a <em>haircut.</em></h2>
+          <div class="hairline" aria-hidden="true"></div>
+          <p class="lead">You do good work, yet the marketing you paid for still left your week swinging between flat-out and quiet. Most owners assume they need more traffic. Usually they have one broken step between the person searching and the phone ringing.</p>
+          <figure class="hp-craft-photo">
+            <img src="../assets/img/b-woodworker-smile.jpg" alt="Independent workshop owner smiling inside his timber workshop" loading="lazy" />
+            <figcaption>Real craft businesses rarely have a quality problem. They have a visibility or handoff leak that sends ready buyers to the next name on the list.</figcaption>
+          </figure>
+        </div>
+
+        <ol class="hp-steps-list reveal" data-delay="1">
+          <li>
+            <span class="hp-step-idx">01</span>
             <div>
-              <p class="eyebrow">Why conventional agencies miss the leak</p>
-              <h2 class="h2">Never ask a barber if you need a haircut.</h2>
-              <p class="body" style="margin-top:14px;">
-                A business that sells Google always finds a Google problem. A business that sells ads always prescribes more ads. Meanwhile, buyers leave at one of four spots along your path.
-              </p>
-              <div class="hp-why__steps">
-                <div class="hp-step is-active" data-step-index="0">
-                  <div class="hp-step__head"><span class="hp-step__num">01</span><h3 class="hp-step__title">Your local listing</h3></div>
-                  <p class="hp-step__desc">Buyers search your trade in your town and call the business sitting above you.</p>
-                </div>
-                <div class="hp-step" data-step-index="1">
-                  <div class="hp-step__head"><span class="hp-step__num">02</span><h3 class="hp-step__title">Your website page</h3></div>
-                  <p class="hp-step__desc">They click through, and the page never answers the job question they came to ask.</p>
-                </div>
-                <div class="hp-step" data-step-index="2">
-                  <div class="hp-step__head"><span class="hp-step__num">03</span><h3 class="hp-step__title">Your ad handoff</h3></div>
-                  <p class="hp-step__desc">They tap an ad and land on a generic homepage instead of the service they searched.</p>
-                </div>
-                <div class="hp-step" data-step-index="3">
-                  <div class="hp-step__head"><span class="hp-step__num">04</span><h3 class="hp-step__title">Your contact or checkout step</h3></div>
-                  <p class="hp-step__desc">They are ready to book or buy, and the last step makes them work too hard.</p>
-                </div>
-              </div>
+              <h3>Where nearby buyers search</h3>
+              <p>Homeowners and local buyers ring the top three names on Google Maps or the business ChatGPT recommends. If you sit fifth, your skill never enters the conversation.</p>
             </div>
-
-            <div class="hp-explode" aria-hidden="true">
-              <div class="hp-slab hp-slab--1 is-active" data-step-index="0">
-                <div class="hp-slab__row"><span class="hp-slab__tag">Spot 01 &middot; First search</span><span class="hp-slab__drop">Drop-off: buried below top 3</span></div>
-                <p class="hp-slab__title">Google Maps &amp; AI answers</p>
-                <p class="hp-slab__note">If your name sits off the first screen, the phone never rings.</p>
-              </div>
-              <div class="hp-slab hp-slab--2" data-step-index="1">
-                <div class="hp-slab__row"><span class="hp-slab__tag">Spot 02 &middot; First click</span><span class="hp-slab__drop">Drop-off: unanswered question</span></div>
-                <p class="hp-slab__title">Service &amp; town pages</p>
-                <p class="hp-slab__note">Buyers leave in seconds when they cannot tell if you do their exact job.</p>
-              </div>
-              <div class="hp-slab hp-slab--3" data-step-index="2">
-                <div class="hp-slab__row"><span class="hp-slab__tag">Spot 03 &middot; Paid search</span><span class="hp-slab__drop">Drop-off: mismatched landing page</span></div>
-                <p class="hp-slab__title">Ad click to dedicated page</p>
-                <p class="hp-slab__note">Paying for clicks that land on a vague homepage burns budget fast.</p>
-              </div>
-              <div class="hp-slab hp-slab--4" data-step-index="3">
-                <div class="hp-slab__row"><span class="hp-slab__tag">Spot 04 &middot; The sale</span><span class="hp-slab__drop">Drop-off: friction at booking</span></div>
-                <p class="hp-slab__title">Call, quote request, or checkout</p>
-                <p class="hp-slab__note">When the last step is slow or unclear, ready buyers walk away.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. KINETIC TYPE REVEAL · T6 + T7 -->
-    <section class="scene-track hp-manifesto" data-scene data-chapter>
-      <div class="scene-stage">
-        <div class="warm-glow hp-manifesto__glow" aria-hidden="true"></div>
-        <div class="scene-world">
-          <div class="container hp-manifesto__inner">
-            <p class="hp-manifesto__lead">
-              If the leak is not the part you pay for, you can pay every month and still hear a quiet phone. So we asked what happens when the people looking at your business have nothing to gain from forcing one answer.
-            </p>
-            <h2 class="hp-manifesto__h2">That&rsquo;s why we created <br />the <em><span class="nowrap">anti-agency.</span></em></h2>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. WHO WE ARE · T8 Counter-Drift -->
-    <section id="who-we-are" class="band" data-chapter>
-      <div class="container">
-        <p class="eyebrow">Two founders &middot; Three specialist businesses</p>
-        <h2 class="h2" data-depth="rise">With three specialist businesses at the table, the answer never has to be what one of us sells.</h2>
-        <p class="lead" style="margin-top:16px; max-width:740px;">
-          Two founders run three small specialist businesses. Whoever runs the business that fits your leak does the work himself. And if the fix is not ours, we tell you straight out.
-        </p>
-
-        <div class="founders-grid">
-          <article class="founder-card" data-depth="card-left">
-            <div class="founder-card__photo">
-              <img src="../assets/img/dominique-matched.jpg" alt="Dominique Fardo, co-founder of The anti-agency" loading="lazy" />
-            </div>
-            <div class="founder-card__body">
-              <span class="founder-card__meta">Switzerland &middot; Imperial Ink &amp; Elyra</span>
-              <h3 class="founder-card__name">Dominique Fardo</h3>
-              <p class="founder-card__bio">
-                I get local businesses into Google Maps and AI answers, and I build sites and shops that turn visits into calls and sales. For Danny&rsquo;s Boutique in Zurich, I built the bilingual website and the Google listing that now ranks first locally.
-              </p>
-            </div>
-          </article>
-
-          <article class="founder-card" data-depth="card-right">
-            <div class="founder-card__photo">
-              <img src="../assets/img/august-matched.jpg" alt="August Nikolai Kvitberg, co-founder of The anti-agency" loading="lazy" />
-            </div>
-            <div class="founder-card__body">
-              <span class="founder-card__meta">Norway &middot; Kvitberg Marketing</span>
-              <h3 class="founder-card__name">August Nikolai Kvitberg</h3>
-              <p class="founder-card__bio">
-                I build Google Ad campaigns and the landing pages they lead to, judged by one number: paid jobs. For Inneklima, an HVAC business in Norway, one campaign and one page brought 22 paid jobs in 34 days.
-              </p>
-            </div>
-          </article>
-        </div>
-
-        <div class="biz-grid">
-          <div class="biz-card" data-depth="rise">
-            <div class="biz-card__logo"><img src="../assets/img/imperial-ink.png" alt="Imperial Ink Consulting logo" loading="lazy" /></div>
-            <h3 class="h3">Imperial Ink Consulting</h3>
-            <p class="body">Gets local businesses found in Google Maps, organic search, and AI answers, with pages built to turn searches into calls.</p>
-          </div>
-          <div class="biz-card" data-depth="rise">
-            <div class="biz-card__logo"><img src="../assets/img/kvitberg-marketing.png" alt="Kvitberg Marketing logo" loading="lazy" /></div>
-            <h3 class="h3">Kvitberg Marketing</h3>
-            <p class="body">Builds one focused Google Ad campaign and one matching landing page for one service, measured by paid jobs.</p>
-          </div>
-          <div class="biz-card" data-depth="rise">
-            <div class="biz-card__logo"><img src="../assets/img/elyra-consulting.png" alt="Elyra Consulting logo" loading="lazy" /></div>
-            <h3 class="h3">Elyra Consulting</h3>
-            <p class="body">Finds where online shoppers hesitate on product and checkout pages, then fixes those pages so more visits turn into orders.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. IS THIS YOU -->
-    <section class="band band--alt" data-chapter>
-      <div class="container">
-        <p class="eyebrow">Who calls us</p>
-        <h2 class="h2" data-depth="rise">You do good work, and the marketing you paid for still left you guessing.</h2>
-        <div class="fit-grid">
-          <div class="fit-list" data-depth="rise">
-            <div class="fit-item"><span class="fit-item__num">01</span><p class="fit-item__text">Your customers come back and recommend you, yet slow weeks still catch you off guard.</p></div>
-            <div class="fit-item"><span class="fit-item__num">02</span><p class="fit-item__text">You paid an agency every month and got ten pages of graphs while nothing changed on your phone.</p></div>
-            <div class="fit-item"><span class="fit-item__num">03</span><p class="fit-item__text">You would rather check one real number than sit through another slide deck.</p></div>
-            <div class="fit-item"><span class="fit-item__num">04</span><p class="fit-item__text">You want to speak directly with the person doing the work, not an account manager reading notes.</p></div>
-          </div>
-          <aside class="fit-aside" data-depth="card-right">
-            <p class="eyebrow" style="margin:0;">What owners tell us on the first call</p>
-            <p class="fit-quote">&ldquo;They sent a report every month with green arrows, and I still felt like I was being taken for a ride.&rdquo;</p>
-            <p class="body">If that sounds familiar, look at two real businesses below where we fixed the exact spot holding them back.</p>
-            <a class="btn btn--ghost btn--sm" href="#results" style="align-self:flex-start;">Inspect real results &darr;</a>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. RESULTS · NORWAY (INNEKLIMA) -->
-    <section id="results" class="band hp-results" data-chapter>
-      <div class="container hp-results__head">
-        <p class="eyebrow">Two real businesses &middot; Two different spots fixed</p>
-        <h2 class="h2" data-depth="rise">Real results for real businesses</h2>
-      </div>
-      <div class="container inneklima-grid">
-        <div class="inneklima-stat-stage" data-depth="card-left">
-          <div class="inneklima-logo-badge">
-            <img src="../assets/img/inneklima-logo.png" alt="Inneklima logo" loading="lazy" />
-          </div>
-          <p class="inneklima-big">22</p>
-          <p class="inneklima-big-label">Paid HVAC jobs in 34 days</p>
-          <div class="kpi-row">
-            <div><div class="kpi__val">8,300 NOK</div><div class="kpi__lbl">Spent on ads</div></div>
-            <div><div class="kpi__val">26</div><div class="kpi__lbl">Inspections booked</div></div>
-            <div><div class="kpi__val">34</div><div class="kpi__lbl">Days live</div></div>
-          </div>
-        </div>
-
-        <div data-depth="rise">
-          <p class="eyebrow">Real results &middot; Norway</p>
-          <h2 class="h2">One ad campaign and one page brought Inneklima 22 paid jobs in 34 days.</h2>
-          <p class="body" style="margin-top:16px;">
-            Inneklima is an HVAC business in Norway. Nearby homeowners were searching for help, yet Inneklima had no targeted ad or dedicated page meeting those searches.
-          </p>
-          <p class="body" style="margin-top:12px;">
-            August built one focused Google Ad campaign and one page offering a free HVAC check to book. Inneklima handled the site visits and closed the work.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7. RESULTS · ZURICH (DANNY'S BOUTIQUE) · one picture of the boutique -->
-    <section class="band band--alt hp-dannys" data-chapter>
-      <div class="container hp-dannys__grid">
-        <div data-depth="rise">
-          <div class="dannys-logo-badge">
-            <img src="../assets/img/dannys-logo.webp" alt="Danny&rsquo;s Boutique logo" loading="lazy" />
-          </div>
-          <p class="eyebrow">Zurich &middot; Website and Google listing</p>
-          <h2 class="h2">Danny&rsquo;s Boutique now sits #1 on Google Maps for Kommissionsgesch&auml;ft Z&uuml;rich.</h2>
-          <p class="body" style="margin-top:16px;">
-            Danny&rsquo;s Boutique sells pre-loved luxury in Zurich. Dominique built the bilingual German and English website so shoppers can inspect pieces, request a try-on, and find the shop, and then built the Google listing for the exact searches Zurich buyers type.
-          </p>
-          <ul class="dannys-ranks">
-            <li><span class="dannys-ranks__pos">#1 on Google Maps</span><span>Kommissionsgesch&auml;ft Z&uuml;rich</span></li>
-            <li><span class="dannys-ranks__pos">Bilingual website</span><span>German and English, built to turn visits into shop visits</span></li>
-          </ul>
-          <a class="btn btn--primary hp-dannys__cta" href="#contact">Tell us about your business &rarr;</a>
-        </div>
-
-        <figure class="hp-dannys__photo" data-depth="card-right">
-          <div class="hp-dannys__frame">
-            <img src="../assets/img/dannys-storefront.jpg" alt="The shop front of Danny&rsquo;s Boutique in Zurich" width="1800" height="1200" loading="lazy" />
-          </div>
-          <figcaption class="screen-caption">The shop front of Danny&rsquo;s Boutique &middot; Zurich</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- 8. DREAM STATE BRIDGE (WWP Mega Diagram) -->
-    <section class="hp-dream" data-chapter>
-      <figure class="hp-dream__film" aria-hidden="true">
-        <video class="hp-dream__video" autoplay muted loop playsinline preload="metadata" poster="../assets/video/workshop-dark-poster.jpg">
-          <source media="(max-width: 760px)" src="../assets/video/workshop-dark-960.mp4" type="video/mp4" />
-          <source src="../assets/video/workshop-dark.mp4" type="video/mp4" />
-        </video>
-      </figure>
-      <div class="hp-dream__shade" aria-hidden="true"></div>
-      <div class="container hp-dream__inner" data-depth="rise">
-        <p class="eyebrow">What changes when the right spot is fixed</p>
-        <h2 class="h2">Your week stops swinging between flat-out and quiet.</h2>
-        <p class="lead">
-          The phone rings with local buyers who already checked your work, found your name first, and called you instead of shopping five quotes. You know which part brought them in because you can check it yourself.
-        </p>
-      </div>
-    </section>
-
-    <!-- 9. HOW YOU PAY · T8 Cascade -->
-    <section id="how-you-pay" class="band" data-chapter>
-      <div class="container">
-        <p class="eyebrow">Milestone terms</p>
-        <h2 class="h2 hp-pay__title" data-depth="rise"><span>Promises don&rsquo;t pay your bills,</span> <span>results do</span></h2>
-        <p class="lead" style="margin-top:14px; max-width:740px;">
-          You never pay for hidden activity. With Imperial Ink Consulting, work moves in three clear parts, with no tie-in contract running in the background.
-        </p>
-
-        <div class="pay-grid">
-          <article class="pay-card" data-depth="card-left">
-            <span class="pay-card__step">Part 1 &middot; To start</span>
-            <h3 class="h3">Baseline map of your town</h3>
-            <p class="body">A first milestone starts the job. Before changing a line, we record where you show up today on Google Maps and in AI answers so you hold a dated benchmark.</p>
-          </article>
-          <article class="pay-card" data-depth="rise">
-            <span class="pay-card__step">Part 2 &middot; Groundwork complete</span>
-            <h3 class="h3">Every fix checked off in writing</h3>
-            <p class="body">We rebuild your Google profile, local pages, listings, and AI visibility signals. The second part is due once every agreed item is live for you to inspect.</p>
-          </article>
-          <article class="pay-card" data-depth="card-right">
-            <span class="pay-card__step">Part 3 &middot; Visible result</span>
-            <h3 class="h3">Top three on Google Maps &amp; named in AI</h3>
-            <p class="body">When buyers in your town search your main service and find you in the top three on Google Maps and named in AI search, we send the live proof and the final part is due.</p>
-          </article>
-        </div>
-
-        <div class="pay-terms" data-depth="rise">
-          <strong>Plain terms before you say yes:</strong> Scope, fee, and the exact result we count go in writing before work begins. Kvitberg Marketing and Elyra Consulting put their own milestone terms in front of you upfront. None of our businesses puts a tie-in contract running in the background.
-        </div>
-      </div>
-    </section>
-
-    <!-- 10. FAQ -->
-    <section id="faq" class="band band--alt" data-chapter>
-      <div class="container">
-        <p class="eyebrow">Straight answers</p>
-        <h2 class="h2" data-depth="rise">What business owners ask before the first call.</h2>
-
-        <div class="faq-list">
-          <div class="faq-item">
-            <button class="faq-btn" type="button" aria-expanded="false" aria-controls="faq-1" data-faq-btn>
-              <span>What does the first look cost?</span><span class="faq-icon">+</span>
-            </button>
-            <div class="faq-panel" id="faq-1" hidden>
-              Nothing. It is a free 20-minute video call with Dominique or August. If one of our businesses is the right fit afterwards, you receive the scope, fee, and terms in writing first.
-            </div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-btn" type="button" aria-expanded="false" aria-controls="faq-2" data-faq-btn>
-              <span>Would you really tell me not to hire you?</span><span class="faq-icon">+</span>
-            </button>
-            <div class="faq-panel" id="faq-2" hidden>
-              Yes. If buyers leave because nobody answers the phone or your opening hours are wrong, no ad campaign will fix that. We will tell you directly so you keep your money.
-            </div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-btn" type="button" aria-expanded="false" aria-controls="faq-3" data-faq-btn>
-              <span>Who actually does the work?</span><span class="faq-icon">+</span>
-            </button>
-            <div class="faq-panel" id="faq-3" hidden>
-              Dominique or August, from the first call to delivery. You are never passed to a junior account manager.
-            </div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-btn" type="button" aria-expanded="false" aria-controls="faq-4" data-faq-btn>
-              <span>Am I locked into a retainer?</span><span class="faq-icon">+</span>
-            </button>
-            <div class="faq-panel" id="faq-4" hidden>
-              No. There is no tie-in contract running in the background with any of our three businesses. Everything is agreed in writing before work starts.
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 11. HOW IT STARTS · 1-2-3 numbered circles, right before Contact -->
-    <section id="how" class="band hp-how" data-chapter>
-      <div class="container">
-        <div class="hp-how__head">
-          <p class="eyebrow">How it starts</p>
-          <h2 class="h2 hp-how__title" data-depth="rise"><span>Ready to start?</span> <span>Here&rsquo;s the simplest process of the whole marketing industry</span></h2>
-        </div>
-        <ol class="hp-how__steps">
-          <li class="hp-how__step" data-depth="card-left">
-            <span class="hp-how__circle" aria-hidden="true">1</span>
-            <h3 class="h3">Tell us about your business</h3>
-            <p class="body">Send us its name and what you want more of, like calls, visits, bookings or sales.</p>
           </li>
-          <li class="hp-how__step" data-depth="rise">
-            <span class="hp-how__circle" aria-hidden="true">2</span>
-            <h3 class="h3">We look at the whole path with you</h3>
-            <p class="body">On a free 20-minute video call, Dominique or August follows your buyer from the first search to the sale and shows you where people give up.</p>
+          <li>
+            <span class="hp-step-idx">02</span>
+            <div>
+              <h3>The page they land on</h3>
+              <p>When someone clicks through and sees vague agency slogans instead of plain proof, real photos and clear service areas, they hit the back button in six seconds.</p>
+            </div>
           </li>
-          <li class="hp-how__step" data-depth="card-right">
-            <span class="hp-how__circle" aria-hidden="true">3</span>
-            <h3 class="h3">You get a straight answer</h3>
-            <p class="body">We tell you which of our businesses should fix it, and on what terms. If none of us is right for it, we say so.</p>
+          <li>
+            <span class="hp-step-idx">03</span>
+            <div>
+              <h3>The ad handoff</h3>
+              <p>Sending paid clicks from Google Ads to a slow homepage burns budget before a buyer ever sees what you actually do.</p>
+            </div>
+          </li>
+          <li>
+            <span class="hp-step-idx">04</span>
+            <div>
+              <h3>The call or enquiry step</h3>
+              <p>Hidden phone numbers, broken mobile forms and slow replies hand ready-to-book work straight to a slower competitor who picked up first.</p>
+            </div>
           </li>
         </ol>
       </div>
+      <span class="edge-label" aria-hidden="true">01 / WHERE BUYERS GIVE UP</span>
     </section>
 
-    <!-- 12. CONTACT · leads by what the visitor does and needs -->
-    <section id="contact" class="band band--alt hp-contact" data-chapter>
-      <div class="container">
-        <div>
-          <p class="eyebrow">Get in touch</p>
-          <h2 class="h2 hp-contact__title" data-depth="rise">Tell us what you want more of</h2>
-          <p class="lead" style="margin-top:14px; max-width:680px;">Pick the line that sounds like your business. Your email goes straight to the founder who does that work.</p>
-          <div class="doors-grid">
-            <a class="door-card" href="mailto:contact@imperialinkconsulting.com?subject=Free%20first%20look%20-%20Local%20business&body=Hi%20Dominique%2C%20my%20business%20and%20town%20are%3A%20" data-depth="card-left">
-              <div>
-                <p class="eyebrow" style="margin-bottom:8px;">Imperial Ink Consulting</p>
-                <h3 class="h3">I run a local business and want nearby buyers to find me on Google Maps and in AI answers.</h3>
-              </div>
-              <span class="door-card__action">Email Dominique &rarr;</span>
-            </a>
-
-            <a class="door-card" href="mailto:august@kvitbergmarketing.com?subject=Free%20first%20look%20-%20Google%20Ads&body=Hi%20August%2C%20my%20business%20is%3A%20" data-depth="rise">
-              <div>
-                <p class="eyebrow" style="margin-bottom:8px;">Kvitberg Marketing</p>
-                <h3 class="h3">I run a service business in Norway and want Google Ads that bring paid jobs.</h3>
-              </div>
-              <span class="door-card__action">Email August &rarr;</span>
-            </a>
-
-            <a class="door-card" href="mailto:contact@elyraconsulting.com?subject=Free%20first%20look%20-%20Online%20shop&body=Hi%20Dominique%2C%20my%20online%20shop%20is%3A%20" data-depth="card-right">
-              <div>
-                <p class="eyebrow" style="margin-bottom:8px;">Elyra Consulting</p>
-                <h3 class="h3">I sell products online and want more of the people who visit to buy.</h3>
-              </div>
-              <span class="door-card__action">Email Dominique &rarr;</span>
-            </a>
+    <!-- 02: TWO FOUNDERS & THREE SPECIALIST BUSINESSES (Warm Linen) -->
+    <section id="founders" class="band-paper-tint sec-pad">
+      <div class="wrap">
+        <div class="reveal">
+          <div class="sec-meta">
+            <span class="sec-num">02</span>
+            <p class="kicker">Who actually does the work</p>
           </div>
+          <h2 class="display-h2">Two founders. Three specialist<br>businesses at <em>one table.</em></h2>
+          <div class="hairline" aria-hidden="true"></div>
+          <p class="lead">Because we run separate specialist businesses across local search, Google Ads and store conversion, neither of us has to force your problem into one tool. When you talk to us, you speak directly with the person doing the work.</p>
+        </div>
+
+        <div class="hp-founders-grid">
+          <article class="hp-founder-card reveal">
+            <div class="hp-founder-photo">
+              <img src="../assets/img/dominique-matched.jpg" alt="Dominique Fardo, co-founder of The Anti-Agency" loading="lazy" />
+            </div>
+            <div>
+              <p class="hp-founder-role">Local SEO &middot; AI Search (GEO) &middot; Pages</p>
+              <h3>Dominique Fardo</h3>
+              <p>Gets local service businesses into Google Maps top three and AI shortlists, and rewrites pages so real buyers pick up the phone.</p>
+            </div>
+          </article>
+
+          <article class="hp-founder-card reveal" data-delay="1">
+            <div class="hp-founder-photo">
+              <img src="../assets/img/august-matched.jpg" alt="August Nikolai Kvitberg, co-founder of The Anti-Agency" loading="lazy" />
+            </div>
+            <div>
+              <p class="hp-founder-role">Google Ads &middot; Paid Acquisition</p>
+              <h3>August Nikolai Kvitberg</h3>
+              <p>Builds tight Google Search campaigns and single-focus landing pages for service businesses that want booked jobs, not vanity clicks.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="hp-specialists reveal" data-delay="2">
+          <div class="hp-spec-col">
+            <div class="hp-spec-logo-wrap">
+              <img src="../assets/img/imperial-ink.png" alt="Imperial Ink Consulting" loading="lazy" />
+            </div>
+            <h3>Imperial Ink Consulting</h3>
+            <p>Google Maps rankings, local authority pages and ChatGPT visibility for trades and local businesses.</p>
+          </div>
+          <div class="hp-spec-col">
+            <div class="hp-spec-logo-wrap">
+              <img src="../assets/img/kvitberg-marketing.png" alt="Kvitberg Marketing" loading="lazy" />
+            </div>
+            <h3>Kvitberg Marketing</h3>
+            <p>High-intent Google Ads and job-focused landing pages for service businesses across Norway and Europe.</p>
+          </div>
+          <div class="hp-spec-col">
+            <div class="hp-spec-logo-wrap">
+              <img src="../assets/img/elyra-consulting.png" alt="Elyra Consulting" loading="lazy" />
+            </div>
+            <h3>Elyra Consulting</h3>
+            <p>Storefront and checkout conversion fixes when an online shop already has visitors who leave without buying.</p>
+          </div>
+        </div>
+      </div>
+      <span class="edge-label" aria-hidden="true">02 / THE FOUNDERS</span>
+    </section>
+
+    <!-- 03: REAL WORK (Warm Cream Paper) -->
+    <section id="results" class="band-paper sec-pad">
+      <div class="wrap">
+        <div class="reveal">
+          <div class="sec-meta">
+            <span class="sec-num">03</span>
+            <p class="kicker">Real proof you can verify</p>
+          </div>
+          <h2 class="display-h2">Two real businesses.<br>No mockups, no <em>fluffed graphs.</em></h2>
+        </div>
+
+        <article class="hp-proof-spread reveal" style="margin-top:36px;">
+          <div>
+            <p class="kicker">Local SEO &middot; Z&uuml;rich, Switzerland</p>
+            <p class="hp-proof-stat">#1 on Google Maps for Kommissionsgesch&auml;ft Z&uuml;rich.</p>
+            <p>Danny&rsquo;s Boutique needed nearby shoppers and consignors to find the shop first. We rebuilt the Google Business Profile, cleaned up local directory citations and structured the site around what Z&uuml;rich buyers actually type into Maps.</p>
+          </div>
+          <div class="hp-proof-media-pair">
+            <img src="../assets/img/dannys-storefront.jpg" alt="Danny's Boutique storefront in Zurich" loading="lazy" />
+            <img class="contain-shot" src="../assets/img/zurich-maps-dannys.png" alt="Live Google Maps screenshot showing Danny's Boutique ranked number 1 in Zurich" loading="lazy" />
+          </div>
+        </article>
+
+        <article class="hp-proof-spread reveal">
+          <div>
+            <p class="kicker">Google Ads &amp; Landing Page &middot; Norway (HVAC)</p>
+            <p class="hp-proof-stat">22 paid HVAC jobs in 34 days.</p>
+            <p>Inneklima, a Norwegian HVAC business, did not need a full rebrand or six months of social posts. One focused Google Search campaign paired with one clear landing page turned high-intent searches directly into booked installations.</p>
+          </div>
+          <div class="hp-proof-media-pair">
+            <img src="../assets/img/c-workshop-owner.jpg" alt="Trades business owner inside his workshop" loading="lazy" />
+            <div class="card-paper" style="display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:14px;">
+              <img src="../assets/img/inneklima-logo.png" alt="Inneklima logo" style="height:36px;width:auto;object-fit:contain;border:none;aspect-ratio:auto;" loading="lazy" />
+              <p style="margin:0;font-size:0.92rem;color:var(--muted-light);">Verified client result: 22 paid jobs within the first 34 days of launch.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+      <span class="edge-label" aria-hidden="true">03 / REAL WORK</span>
+    </section>
+
+    <!-- 04: HOW YOU PAY (Warm Hearth Dark) -->
+    <section id="how-you-pay" class="band-hearth sec-pad">
+      <div class="wrap hp-pay-grid">
+        <div class="reveal">
+          <div class="sec-meta">
+            <span class="sec-num">04</span>
+            <p class="kicker">Plain terms</p>
+          </div>
+          <h2 class="display-h2">Promises never paid a bill.<br><em>Results</em> do.</h2>
+          <div class="hairline" aria-hidden="true"></div>
+          <p class="lead">You never sign a twelve-month retainer just to find out whether we know what we are doing. Ongoing local SEO starts at &pound;500/month with no tie-in contract running in the background, and every piece of work starts with a written baseline of where you stand today.</p>
+          <div class="hp-guarantee-box">
+            <strong>Top three on Google Maps in your town, or you don&rsquo;t pay.</strong>
+            <p>For local Maps work, we measure from a neutral town search, not your own phone, and check every fix off in plain English.</p>
+          </div>
+        </div>
+
+        <figure class="hp-pay-photo reveal" data-delay="1">
+          <img src="../assets/img/c-coffee-meeting.jpg" alt="Two people reviewing notes over coffee on a wooden table" loading="lazy" />
+          <figcaption>Our first call feels like a coffee across the table, not a sales pitch. We look at your live search results together and tell you what is actually broken.</figcaption>
+        </figure>
+      </div>
+      <span class="edge-label" aria-hidden="true">04 / PLAIN TERMS</span>
+    </section>
+
+    <!-- 05: HONEST QUESTIONS (Warm Cream Paper) -->
+    <section class="band-paper sec-pad-tight">
+      <div class="wrap" style="max-width:860px;">
+        <div class="reveal">
+          <div class="sec-meta">
+            <span class="sec-num">05</span>
+            <p class="kicker">Before we speak</p>
+          </div>
+          <h2 class="display-h2">Questions owners ask before<br>getting on a <em>first call.</em></h2>
+        </div>
+
+        <div class="hp-faq-list reveal" data-delay="1">
+          <details open>
+            <summary>Will I be handed off to an account manager after the call?</summary>
+            <p>No. Dominique or August takes the first look with you and does the actual build. There is no middle layer between the person you speak with and the person touching your listing or campaigns.</p>
+          </details>
+          <details>
+            <summary>What if I have already been burned by an SEO or ads agency?</summary>
+            <p>Most of the owners we speak with have been. That is why we show you your live neutral search standing on screen first, explain what we would fix in plain English, and work with no tie-in contract running in the background.</p>
+          </details>
+          <details>
+            <summary>Do you only work on Google Maps?</summary>
+            <p>No. We start by looking at your whole path from search to sale. If your Maps position is already strong and your landing page or Google Ads setup is the leak, we tell you straight and fix that instead.</p>
+          </details>
+          <details>
+            <summary>What happens on the 20-minute first look?</summary>
+            <p>We pull up your business, your top three local competitors and your site live. You leave with the exact reason buyers are choosing someone else, whether you work with us or hand the notes to your own team.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06: PERSONAL FOUNDER NOTE & CONTACT (Warm Linen) -->
+    <section id="contact" class="band-paper-tint sec-pad">
+      <div class="wrap">
+        <div class="founder-note reveal">
+          <div class="founder-avatars">
+            <img src="../assets/img/dominique-matched.jpg" alt="Dominique Fardo" loading="lazy" />
+            <img src="../assets/img/august-matched.jpg" alt="August Nikolai Kvitberg" loading="lazy" />
+          </div>
+          <div>
+            <p class="kicker" style="margin-bottom:8px;">A direct note from both of us</p>
+            <p style="margin:0;font-size:1.02rem;color:var(--text-light);">Tell us what your business does and where you want more booked work. One of us will look at your live search results by hand and reply with what we actually see. No automated drip sequence, no hard sell.</p>
+            <div class="founder-sig-row">
+              <svg width="136" height="28" viewBox="0 0 136 28" fill="none" aria-label="Dominique and August signature">
+                <path d="M4 20 C12 6, 22 6, 20 18 C19 23, 28 11, 35 16 C40 20, 46 10, 54 16 C60 20, 65 13, 72 16" stroke="#12100e" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+                <path d="M84 20 C90 7, 98 8, 99 18 C100 22, 108 11, 114 16 C120 20, 126 12, 132 15" stroke="#c23d0d" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+              </svg>
+              <div>
+                <div class="sig-names">Dominique Fardo &amp; August Nikolai Kvitberg</div>
+                <div class="sig-role">Co-founders, The Anti-Agency</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal" style="margin-top:44px;">
+          <h2 class="display-h2">Pick the path that fits<br>your business <em>today.</em></h2>
+        </div>
+
+        <div class="hp-contact-grid">
+          <a class="hp-contact-card reveal" href="mailto:contact@imperialinkconsulting.com?subject=Free%20first%20look%20-%20Local%20business&amp;body=Hi%20Dominique%2C%20my%20business%20and%20town%20are%3A%20">
+            <div>
+              <p class="kicker">Local business &middot; UK &amp; Europe</p>
+              <h3>I want nearby buyers to find me on Google Maps and in AI answers.</h3>
+              <p>Direct to Dominique at Imperial Ink Consulting.</p>
+            </div>
+            <span class="hp-contact-cta">Email Dominique &rarr;</span>
+          </a>
+
+          <a class="hp-contact-card reveal" data-delay="1" href="mailto:august@kvitbergmarketing.com?subject=Free%20first%20look%20-%20Google%20Ads&amp;body=Hi%20August%2C%20my%20business%20is%3A%20">
+            <div>
+              <p class="kicker">Service business &middot; Norway &amp; Europe</p>
+              <h3>I want Google Ads and a landing page that bring paid jobs.</h3>
+              <p>Direct to August at Kvitberg Marketing.</p>
+            </div>
+            <span class="hp-contact-cta">Email August &rarr;</span>
+          </a>
+
+          <a class="hp-contact-card reveal" data-delay="2" href="mailto:contact@elyraconsulting.com?subject=Free%20first%20look%20-%20Online%20shop&amp;body=Hi%20Dominique%2C%20my%20online%20shop%20is%3A%20">
+            <div>
+              <p class="kicker">Online store</p>
+              <h3>I already get visitors, and I want more of them to buy.</h3>
+              <p>Direct to Dominique at Elyra Consulting.</p>
+            </div>
+            <span class="hp-contact-cta">Email about your store &rarr;</span>
+          </a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="aa-footer">
-    <div class="container aa-footer__inner">
-      <div>
-        <strong style="color:var(--ink);">The anti-agency</strong> &middot; Dominique Fardo &amp; August Nikolai Kvitberg<br />
-        Imperial Ink Consulting &middot; Kvitberg Marketing &middot; Elyra Consulting
-      </div>
-      <div class="aa-footer__links">
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="brand"><span class="brand-dot" aria-hidden="true"></span>The Anti-Agency</div>
+      <div class="footer-links">
         <a href="mailto:contact@imperialinkconsulting.com">contact@imperialinkconsulting.com</a>
         <a href="mailto:august@kvitbergmarketing.com">august@kvitbergmarketing.com</a>
-        <a href="mailto:contact@elyraconsulting.com">contact@elyraconsulting.com</a>
-        <a href="terms.html">Terms of Service</a>
-        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms</a>
+        <a href="privacy.html">Privacy</a>
       </div>
     </div>
   </footer>
 
   <script src="../engine/aa-motion.js"></script>
-
-  <script>
-    (() => {
-      const slabs = Array.from(document.querySelectorAll('.hp-why .hp-slab'));
-      if (!slabs.length) return;
-      const mq = window.matchMedia('(max-width: 960px)');
-      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
-      const clamp = (v) => Math.max(0, Math.min(1, v));
-      function tick() {
-        const mobile = mq.matches && !reduced.matches;
-        const vh = window.innerHeight || 800;
-        for (const el of slabs) {
-          if (!mobile) { el.style.removeProperty('--slab-in'); continue; }
-          const top = el.getBoundingClientRect().top;
-          const v = clamp((vh * 0.96 - top) / (vh * 0.38));
-          el.style.setProperty('--slab-in', v.toFixed(4));
-        }
-      }
-      let ticking = false;
-      function onScroll() {
-        if (ticking) return;
-        ticking = true;
-        requestAnimationFrame(() => { tick(); ticking = false; });
-      }
-      window.addEventListener('scroll', onScroll, { passive: true });
-      window.addEventListener('resize', onScroll, { passive: true });
-      tick();
-    })();
-  </script>
 </body>
 </html>

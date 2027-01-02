@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Who Takes Your Town's Calls? | The anti-agency</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0a09'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23ff5a1f'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="../assets/fonts/fonts.css" />
+  <link rel="stylesheet" href="../engine/aa-motion.css" />
+  <link rel="stylesheet" href="lead-magnet.css" />
+</head>
+<body>
+  <header class="aa-header">
+    <div class="container aa-header__inner">
+      <a class="aa-brand" href="../homepage/index.html"><span class="aa-brand__dot"></span>The anti-agency</a>
+      <span class="aa-step-tag">Step 1 of 2 &middot; Local Call Breakdown</span>
+      <div class="aa-header__right">
+        <a class="btn btn--primary btn--sm aa-header__cta" href="#top-form">See my town's top three &rarr;</a>
+        <button class="aa-menu-btn" type="button" aria-label="Open menu" aria-expanded="false" data-menu-btn>
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="aa-drawer" data-drawer>
+    <a href="#top-form">See my town's top three</a>
+    <a href="#real-proof">Real UK search proof</a>
+    <a href="#what-you-get">What we send you</a>
+    <a href="../upsell/index.html">New Year bundle (&pound;850)</a>
+  </div>
+
+  <main id="top">
+    <!-- 1. ABOVE THE FOLD: CURIOSITY + DESIRE + FORM #1 -->
+    <section class="lm-hero">
+      <div class="warm-glow lm-hero__glow" aria-hidden="true"></div>
+      <div class="container lm-hero__grid">
+        <div class="lm-hero__copy">
+          <p class="eyebrow">UK Trades Owners &middot; Roofers &middot; Plumbers &middot; Electricians &middot; Builders</p>
+          <h1 class="h1 lm-hero__h1">Three competitors in your town are taking the calls that should be ringing your phone.</h1>
+          <p class="lead lm-hero__lead">
+            Homeowners don't scroll past page one. They ring the top three on Google Maps, or whoever ChatGPT names first.
+          </p>
+          <p class="body lm-hero__sub">
+            Enter your trade and town. We'll send you the exact three names taking your local calls today and why Google and ChatGPT pick them over you.
+          </p>
+          <ul class="lm-trust-list">
+            <li>Pulled from a neutral UK location, not your own phone</li>
+            <li>Covers both Google Maps Top 3 and ChatGPT answers</li>
+            <li>No tie-in contract running in the background</li>
+          </ul>
+        </div>
+
+        <div class="lm-form-card" id="top-form">
+          <p class="lm-form-card__eyebrow">Takes 20 seconds &middot; Free</p>
+          <h2 class="h3 lm-form-card__title">See who is taking your town's calls</h2>
+
+          <form class="lm-form" data-town-form novalidate>
+            <div class="lm-field">
+              <label for="topBusiness">Business name</label>
+              <input id="topBusiness" name="businessName" type="text" placeholder="e.g. Oakridge Roofing Ltd" required />
+            </div>
+            <div class="lm-field-row">
+              <div class="lm-field">
+                <label for="topTrade">Main trade</label>
+                <input id="topTrade" name="trade" type="text" placeholder="e.g. Roofer, Plumber" required />
+              </div>
+              <div class="lm-field">
+                <label for="topTown">Town</label>
+                <input id="topTown" name="town" type="text" placeholder="e.g. Exeter, Leeds" required />
+              </div>
+            </div>
+            <div class="lm-field">
+              <label for="topEmail">Where should we send it?</label>
+              <input id="topEmail" name="email" type="email" placeholder="you@yourtrade.co.uk" required />
+            </div>
+            <p class="lm-error" data-form-error hidden></p>
+            <button class="btn btn--primary lm-submit" type="submit" data-submit-btn>Send me my town's top three &rarr;</button>
+            <p class="lm-form-card__note">Hand-checked by the two founders. Sent straight to your inbox.</p>
+          </form>
+
+          <div class="lm-result" data-form-result hidden>
+            <span class="lm-result__tag" data-result-tag>Breakdown logged</span>
+            <h3 class="h3" data-result-title>We're pulling your town now.</h3>
+            <p class="body" data-result-body></p>
+            <ol class="lm-result__list" data-result-list></ol>
+            <a class="btn btn--primary lm-submit" data-upsell-link href="../upsell/index.html">See the &pound;850 New Year fix &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. REAL UK PROOF: WHY AGENCIES MISSED THIS -->
+    <section class="band band--alt" id="real-proof">
+      <div class="container">
+        <div class="lm-section-head">
+          <p class="eyebrow">Real UK Search &middot; Exeter Roofers</p>
+          <h2 class="h2">Two lists decide who gets rung. Most agencies only touch half of one.</h2>
+          <p class="lead lm-section-lead">
+            Your own phone lies because Google remembers your history. Three miles away, a homeowner sees two shortlists. Sit outside them and the good jobs go to whoever sits inside.
+          </p>
+        </div>
+
+        <div class="lm-proof-grid">
+          <figure class="lm-proof-figure">
+            <div class="screen-plane">
+              <img src="../assets/img/uk-google-exeter.png" alt="Real Google Maps search for roofer Exeter showing top three listings above the cut" loading="lazy" />
+            </div>
+            <figcaption class="screen-caption">Real Google Maps search: &ldquo;roofer Exeter&rdquo; &mdash; #1 to #3 get the tap-to-call; #4 is already cut off.</figcaption>
+          </figure>
+
+          <figure class="lm-proof-figure">
+            <div class="screen-plane">
+              <img src="../assets/img/uk-chatgpt-exeter.png" alt="Real ChatGPT answer for Who are the best roofers in Exeter listing names and phone numbers" loading="lazy" />
+            </div>
+            <figcaption class="screen-caption">Real ChatGPT answer: &ldquo;Who are the best roofers in Exeter?&rdquo; &mdash; names and phone numbers handed straight to the buyer.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. WHAT YOU GET + WHO CHECKS IT (FOUNDERS BELOW THE FOLD) -->
+    <section class="band" id="what-you-get">
+      <div class="container">
+        <div class="lm-section-head">
+          <p class="eyebrow">What Lands In Your Inbox</p>
+          <h2 class="h2">No 40-page agency PDF. Three straight answers.</h2>
+        </div>
+
+        <div class="lm-deliverables">
+          <div class="lm-deliv">
+            <span class="lm-deliv__num">01</span>
+            <div>
+              <h3 class="h3">Your real Google Maps standing</h3>
+              <p class="body">Who holds #1 to #3 in your town from a neutral UK scan, and where you sit today.</p>
+            </div>
+          </div>
+          <div class="lm-deliv">
+            <span class="lm-deliv__num">02</span>
+            <div>
+              <h3 class="h3">Who ChatGPT names first</h3>
+              <p class="body">The exact businesses AI recommends when a homeowner asks who to hire for your trade.</p>
+            </div>
+          </div>
+          <div class="lm-deliv">
+            <span class="lm-deliv__num">03</span>
+            <div>
+              <h3 class="h3">The gap keeping you out</h3>
+              <p class="body">The exact local signals those three competitors have that you don't &mdash; in plain English.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lm-founders-strip" id="founders">
+          <div class="lm-founders-strip__head">
+            <p class="eyebrow">Who Checks Your Town</p>
+            <p class="body">Two founders, zero account managers. We pull your town ourselves.</p>
+          </div>
+          <div class="lm-founders-pair">
+            <article class="lm-founder">
+              <img src="../assets/img/dominique-matched.jpg" alt="Dominique Fardo" loading="lazy" />
+              <div>
+                <strong>Dominique Fardo</strong>
+                <span>Imperial Ink Consulting &middot; Local SEO &amp; AI Search</span>
+              </div>
+            </article>
+            <article class="lm-founder">
+              <img src="../assets/img/august-matched.jpg" alt="August Nikolai Kvitberg" loading="lazy" />
+              <div>
+                <strong>August Nikolai Kvitberg</strong>
+                <span>Kvitberg Marketing &middot; Paid Demand &amp; Conversion</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. FINAL SECTION: FORM #2 -->
+    <section class="band band--alt lm-bottom-cta" id="bottom-form">
+      <div class="container lm-bottom-cta__wrap">
+        <div class="lm-bottom-cta__copy">
+          <p class="eyebrow">Before January Fills Their Diary</p>
+          <h2 class="h2">See the three names taking your local calls today.</h2>
+          <p class="lead">
+            Takes 20 seconds. We'll send your town's Google Maps top three and ChatGPT shortlist straight to your inbox &mdash; no tie-in contract running in the background.
+          </p>
+        </div>
+
+        <div class="lm-form-card">
+          <form class="lm-form" data-town-form novalidate>
+            <div class="lm-field">
+              <label for="botBusiness">Business name</label>
+              <input id="botBusiness" name="businessName" type="text" placeholder="e.g. Oakridge Roofing Ltd" required />
+            </div>
+            <div class="lm-field-row">
+              <div class="lm-field">
+                <label for="botTrade">Main trade</label>
+                <input id="botTrade" name="trade" type="text" placeholder="e.g. Roofer, Plumber" required />
+              </div>
+              <div class="lm-field">
+                <label for="botTown">Town</label>
+                <input id="botTown" name="town" type="text" placeholder="e.g. Exeter, Leeds" required />
+              </div>
+            </div>
+            <div class="lm-field">
+              <label for="botEmail">Where should we send it?</label>
+              <input id="botEmail" name="email" type="email" placeholder="you@yourtrade.co.uk" required />
+            </div>
+            <p class="lm-error" data-form-error hidden></p>
+            <button class="btn btn--primary lm-submit" type="submit" data-submit-btn>Send me my town's top three &rarr;</button>
+            <p class="lm-form-card__note">Free &middot; Hand-checked by Dominique &amp; August.</p>
+          </form>
+
+          <div class="lm-result" data-form-result hidden>
+            <span class="lm-result__tag" data-result-tag>Breakdown logged</span>
+            <h3 class="h3" data-result-title>We're pulling your town now.</h3>
+            <p class="body" data-result-body></p>
+            <ol class="lm-result__list" data-result-list></ol>
+            <a class="btn btn--primary lm-submit" data-upsell-link href="../upsell/index.html">See the &pound;850 New Year fix &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="aa-footer">
+    <div class="container aa-footer__inner">
+      <div class="aa-footer__brand">
+        <a class="aa-brand" href="../homepage/index.html"><span class="aa-brand__dot"></span>The anti-agency</a>
+        <p class="aa-footer__note">Imperial Ink Consulting &middot; Kvitberg Marketing &middot; Elyra Consulting</p>
+      </div>
+      <div class="aa-footer__links">
+        <a href="mailto:hello@theantiagency.marketing">hello@theantiagency.marketing</a>
+        <a href="../homepage/terms.html">Terms</a>
+        <a href="../homepage/privacy.html">Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../engine/aa-motion.js"></script>
+  <script src="lead-magnet.js"></script>
+</body>
+</html>

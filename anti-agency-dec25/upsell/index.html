@@ -1,226 +1,181 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-GB">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>New Year Bundle (&pound;850) | The anti-agency</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0a09'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23ff5a1f'/%3E%3C/svg%3E" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>New Year Bundle &pound;850 | The Anti-Agency</title>
+  <meta name="description" content="Skip twelve months of agency retainers. Get Google Local SEO and AI Search (GEO) built together in one flat £850 New Year bundle." />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0a09'/%3E%3Ccircle cx='32' cy='32' r='16' fill='%23ff5a1f'/%3E%3C/svg%3E" />
   <link rel="stylesheet" href="../assets/fonts/fonts.css" />
-  <link rel="stylesheet" href="../engine/aa-motion.css" />
+  <link rel="stylesheet" href="../engine/aa-warm.css" />
   <link rel="stylesheet" href="upsell.css" />
 </head>
 <body>
-  <header class="aa-header">
-    <div class="container aa-header__inner">
-      <a class="aa-brand" href="../homepage/index.html"><span class="aa-brand__dot"></span>The anti-agency</a>
-      <span class="aa-step-tag" id="upGreeting">Step 2 of 2 &middot; New Year Bundle</span>
-      <div class="aa-header__right">
-        <a class="btn btn--primary btn--sm aa-header__cta" href="#claim">Claim &pound;850 bundle &rarr;</a>
-        <button class="aa-menu-btn" type="button" aria-label="Open menu" aria-expanded="false" data-menu-btn>
-          <span></span><span></span>
-        </button>
-      </div>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../homepage/"><span class="brand-dot" aria-hidden="true"></span>The Anti-Agency</a>
+      <span class="step-pill">Step 2 of 2 &middot; New Year Bundle</span>
+      <a class="btn btn-primary btn-sm" href="#claim-decision">Claim &pound;850 bundle &rarr;</a>
     </div>
   </header>
 
-  <div class="aa-drawer" data-drawer>
-    <a href="#compare">Agency vs. New Year bundle</a>
-    <a href="#proof">Real local results</a>
-    <a href="#claim">Claim the &pound;850 bundle</a>
-    <a href="../lead-magnet/index.html">Back to Step 1</a>
+  <div class="up-status-strip">
+    <div class="wrap up-status-inner">
+      <span class="up-status-dot" aria-hidden="true"></span>
+      <span id="upGreeting">Step 2 of 2 &middot; Your free town breakdown is queued and on its way to your inbox.</span>
+    </div>
   </div>
 
-  <main id="top">
-    <!-- 1. ABOVE THE FOLD: OFFER + PRICE ANCHOR (£2,000 RED -> £850 GREEN) -->
-    <section class="up-hero">
-      <div class="warm-glow up-hero__glow" aria-hidden="true"></div>
-      <div class="container up-hero__grid">
-        <div class="up-hero__copy">
-          <p class="eyebrow">Step 2 of 2 &middot; New Year Bundle &middot; Google Local SEO + AI Search (GEO)</p>
-          <h1 class="h1 up-hero__h1">Take those top three spots back &mdash; without another monthly agency bill.</h1>
-          <p class="lead up-hero__lead">
-            Your town breakdown is on its way. If you'd rather take January's calls now, we combined our full Google Local SEO and AI Search (GEO) build into one flat New Year bundle.
-          </p>
-          <div class="up-hero__actions">
-            <a class="btn btn--primary" href="#claim">Claim the &pound;850 New Year bundle &rarr;</a>
-            <button class="btn btn--ghost" type="button" id="heroPassLink">No thanks, just send my breakdown</button>
+  <main>
+    <!-- WARM CREAM PAPER HERO (Distinct editorial offer sheet, zero forms) -->
+    <section class="up-hero band-paper">
+      <div class="wrap up-hero-grid">
+        <div>
+          <h1 class="kicker-h1">New Year Bundle &middot; Google Local SEO + AI Search (GEO)</h1>
+          <p class="display-h1">Take those top three spots back without another <em>monthly agency bill.</em></p>
+          <div class="hairline" aria-hidden="true"></div>
+          <p class="lead">Your town breakdown is already on its way. If you would rather claim January&rsquo;s calls right now, we combined our full Google Local SEO build and AI Search (GEO) layer into one flat New Year bundle. One trade per town, built directly by Dominique and August.</p>
+
+          <div class="up-mobile-price"><span class="price-old">&pound;2,000</span><span class="price-new">&pound;850</span><span style="font-size:0.86rem;color:var(--muted-light);">flat New Year build</span></div>
+          <div id="claim-decision" class="up-actions">
+            <button type="button" class="btn btn-primary" id="upClaimBtn">Claim the &pound;850 New Year bundle &rarr;</button>
+            <button type="button" class="btn btn-ghost-light" id="upPassBtn">No thanks, just send my breakdown</button>
+          </div>
+
+          <div id="upClaimPanel" class="up-decision-panel" aria-live="polite">
+            <p class="kicker" style="margin-bottom:6px;">Spot held for your review</p>
+            <h2 class="display-h3" style="margin-bottom:8px;">Let us confirm your town is open.</h2>
+            <p id="upClaimCopy" style="margin:0 0 16px;font-size:0.94rem;color:var(--muted-light);">We only take one business per trade in each town. Click below to send Dominique a prefilled email with your town so we can check availability today.</p>
+            <a id="upMailLink" class="btn btn-dark btn-sm" href="mailto:contact@imperialinkconsulting.com?subject=New%20Year%20Bundle%20%C2%A3850%20-%20Town%20Check">Confirm my town with Dominique &rarr;</a>
+          </div>
+
+          <div id="upPassPanel" class="up-decision-panel" aria-live="polite" style="border-color:var(--rule-light);">
+            <p class="kicker" style="margin-bottom:6px;">All good</p>
+            <h2 class="display-h3" style="margin-bottom:6px;">Your town breakdown is still on its way.</h2>
+            <p style="margin:0;font-size:0.94rem;color:var(--muted-light);">Dominique and August are pulling your neutral Google Maps and ChatGPT results by hand. Check your inbox shortly.</p>
           </div>
         </div>
 
-        <aside class="up-offer-card" aria-label="New Year Bundle Summary">
-          <span class="up-offer-card__tag">One trade per town &middot; One-off build</span>
-          <div class="up-price-row">
-            <del class="up-price-old">&pound;2,000</del>
-            <strong class="up-price-new">&pound;850</strong>
-            <span class="up-price-unit">flat</span>
+        <aside class="up-offer-sheet">
+          <p class="kicker" style="margin-bottom:10px;">One trade per town &middot; One-off build</p>
+          <div class="price-anchor">
+            <span class="price-old">&pound;2,000</span>
+            <span class="price-new">&pound;850</span>
+            <span style="font-size:0.86rem;color:var(--muted-light);">flat, once</span>
           </div>
-          <p class="up-offer-card__sub">Google Local SEO + AI Search (GEO) built together in one go.</p>
-          <ul class="up-offer-list">
-            <li>Google Business Profile &amp; local ranking rebuild</li>
-            <li>ChatGPT &amp; AI Search (GEO) citation layer</li>
+          <p style="margin:12px 0 0;font-size:0.92rem;color:var(--muted-light);">Google Local SEO + AI Search (GEO) built together in one go. Separate from our ongoing &pound;500/month local SEO plan.</p>
+          <ul class="up-deliverables">
+            <li>Full Google Business Profile and local Maps ranking rebuild</li>
+            <li>ChatGPT and AI Search (GEO) citation and recommendation layer</li>
+            <li>Neutral town tracking from day one, never your own phone</li>
             <li>No tie-in contract running in the background</li>
           </ul>
-          <p class="up-guarantee">Top three on Google Maps in your town, or you don't pay.</p>
+          <div class="up-guarantee">Top three on Google Maps in your town, or you don&rsquo;t pay.</div>
         </aside>
       </div>
+      <span class="edge-label" aria-hidden="true">STEP 02 / NEW YEAR BUNDLE</span>
     </section>
 
-    <!-- 2. ONE SINGLE CLEAN COMPARISON BOX -->
-    <section class="band band--alt" id="compare">
-      <div class="container">
-        <div class="up-section-head">
-          <p class="eyebrow">The Maths</p>
-          <h2 class="h2">One flat build vs. twelve monthly agency invoices.</h2>
+    <!-- ONE SINGLE SIMPLE COMPARISON BOX (Warm Linen) -->
+    <section class="band-paper-tint sec-pad">
+      <div class="wrap" style="max-width:980px;">
+        <div class="reveal">
+          <div class="sec-meta">
+            <span class="sec-num">01</span>
+            <p class="kicker">The maths in plain sight</p>
+          </div>
+          <h2 class="display-h2">One flat build versus twelve<br>monthly agency <em>invoices.</em></h2>
         </div>
 
-        <div class="compare-box">
-          <div class="compare-box__col compare-box__col--agency">
-            <div class="compare-box__head">
-              <span class="compare-box__label">Typical UK SEO Agency</span>
-              <div class="compare-box__price">&pound;750 &ndash; &pound;1,200<span>/month</span></div>
-              <p class="compare-box__sub">&pound;9,000 &ndash; &pound;14,400 a year</p>
-            </div>
-            <ul class="compare-box__list">
-              <li>Monthly retainer rolling on whether calls arrive or not</li>
-              <li>Google only &mdash; ignores ChatGPT &amp; AI shortlists</li>
-              <li>Handed off to a junior account manager</li>
-              <li>40-page graph PDFs instead of local calls</li>
-            </ul>
-          </div>
-
-          <div class="compare-box__col compare-box__col--bundle">
-            <div class="compare-box__head">
-              <span class="compare-box__label compare-box__label--accent">Anti-Agency New Year Bundle</span>
-              <div class="compare-box__price">
-                <del class="up-price-old up-price-old--sm">&pound;2,000</del>
-                <strong class="up-price-new up-price-new--sm">&pound;850</strong>
-                <span>one-off</span>
-              </div>
-              <p class="compare-box__sub">No tie-in contract running in the background</p>
-            </div>
-            <ul class="compare-box__list">
-              <li>Google Local SEO + AI Search (GEO) built together</li>
-              <li>One trade per town &mdash; never your local rival</li>
-              <li>Built directly by Dominique &amp; August</li>
-              <li>Top three on Google Maps in your town, or you don't pay</li>
-            </ul>
-          </div>
+        <div class="up-compare-box reveal" data-delay="1">
+          <table class="up-compare-table">
+            <thead>
+              <tr>
+                <th style="width:24%;">What matters</th>
+                <th style="width:38%;">Typical UK SEO agency</th>
+                <th class="col-aa" style="width:38%;">New Year Bundle (&pound;850)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Price</strong></td>
+                <td>&pound;800+ every month (&pound;9,600+ a year)</td>
+                <td class="col-aa"><span style="text-decoration:line-through;color:var(--red-light);margin-right:6px;">&pound;2,000</span><strong style="color:var(--green-light);">&pound;850 flat</strong> once</td>
+              </tr>
+              <tr>
+                <td><strong>Tie-in</strong></td>
+                <td>6 to 12 month lock-in</td>
+                <td class="col-aa">No tie-in contract running in the background</td>
+              </tr>
+              <tr>
+                <td><strong>What gets built</strong></td>
+                <td>Slow monthly tweaks and PDF reports</td>
+                <td class="col-aa">Google Local SEO + AI Search (GEO) built together</td>
+              </tr>
+              <tr>
+                <td><strong>Accountability</strong></td>
+                <td>"SEO takes time" while you keep paying</td>
+                <td class="col-aa">Top three on Google Maps in your town, or you don&rsquo;t pay.</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </div>
     </section>
 
-    <!-- 3. REAL PROOF (STRICTLY SEPARATE, VERIFIED ONLY) -->
-    <section class="band" id="proof">
-      <div class="container">
-        <div class="up-section-head">
-          <p class="eyebrow">Real Local Work</p>
-          <h2 class="h2">Two verified businesses. Zero mockups.</h2>
+    <!-- REAL PROOF + PERSONAL FOUNDER NOTE (Warm Cream Paper) -->
+    <section class="band-paper sec-pad">
+      <div class="wrap">
+        <div class="reveal">
+          <div class="sec-meta">
+            <span class="sec-num">02</span>
+            <p class="kicker">Verified businesses</p>
+          </div>
+          <h2 class="display-h2">Real work built by the<br>two people <em>signing this page.</em></h2>
         </div>
 
-        <div class="up-proof-grid">
-          <article class="up-case">
-            <div class="up-case__media">
-              <img src="../assets/img/dannys-storefront.jpg" alt="Danny's Boutique storefront in Zurich" loading="lazy" />
-            </div>
-            <div class="up-case__body">
-              <p class="eyebrow">Zurich Retail</p>
-              <h3 class="h3">Danny's Boutique &mdash; #1 on Google Maps</h3>
-              <p class="body">#1 on Google Maps for &ldquo;Kommissionsgesch&auml;ft Z&uuml;rich&rdquo; on clean local signals &mdash; zero paid ads.</p>
-            </div>
-          </article>
-
-          <article class="up-case up-case--stats">
-            <div class="up-case__logo-bar">
-              <img src="../assets/img/inneklima-logo.png" alt="Inneklima logo" loading="lazy" />
-              <span class="up-case__tag">Norway HVAC</span>
-            </div>
-            <div class="up-case__body">
-              <h3 class="h3">Inneklima &mdash; 22 paid jobs in 34 days</h3>
-              <div class="up-stat-row">
-                <div><strong>8,300 NOK</strong><span>Spend</span></div>
-                <div><strong>26</strong><span>Inspections</span></div>
-                <div><strong>22</strong><span>Paid jobs</span></div>
-                <div><strong>34 days</strong><span>Window</span></div>
-              </div>
-              <p class="body">Local HVAC demand turned into booked inspections and closed jobs, not vanity clicks.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. CLAIM THE £850 NEW YEAR BUNDLE -->
-    <section class="band band--alt" id="claim">
-      <div class="container up-claim-grid">
-        <div class="up-claim-copy">
-          <p class="eyebrow">Claim Your Town</p>
-          <h2 class="h2">Lock in the &pound;850 New Year bundle.</h2>
-          <p class="lead up-claim-lead">
-            <del class="up-price-old up-price-old--inline">&pound;2,000</del>
-            <strong class="up-price-new up-price-new--inline">&pound;850</strong>
-            one-off &middot; Google Local SEO + AI Search (GEO).
-          </p>
-          <p class="body">
-            No card charged here. We check your town is open (one trade per town) and confirm on a 15-minute call. Top three on Google Maps in your town, or you don't pay.
-          </p>
-
-          <div class="up-founders">
-            <div class="up-founder">
-              <img src="../assets/img/dominique-matched.jpg" alt="Dominique Fardo" loading="lazy" />
-              <div><strong>Dominique Fardo</strong><span>Imperial Ink Consulting</span></div>
-            </div>
-            <div class="up-founder">
-              <img src="../assets/img/august-matched.jpg" alt="August Nikolai Kvitberg" loading="lazy" />
-              <div><strong>August Nikolai Kvitberg</strong><span>Kvitberg Marketing</span></div>
-            </div>
-          </div>
+        <div class="up-proof-row">
+          <figure class="proof-plate reveal">
+            <img src="../assets/img/zurich-maps-dannys.png" alt="Danny's Boutique ranked number 1 on Google Maps in Zurich" style="aspect-ratio:16/10;object-fit:contain;background:#ffffff;" loading="lazy" />
+            <figcaption class="proof-caption"><strong>Danny&rsquo;s Boutique (Z&uuml;rich).</strong> Ranked #1 on Google Maps for Kommissionsgesch&auml;ft Z&uuml;rich after rebuilding the Google profile, citations and local pages.</figcaption>
+          </figure>
+          <figure class="proof-plate reveal" data-delay="1">
+            <img src="../assets/img/c-workshop-owner.jpg" alt="Trades owner inside his workshop" style="aspect-ratio:16/10;object-fit:cover;" loading="lazy" />
+            <figcaption class="proof-caption"><strong>Inneklima (Norway, HVAC).</strong> 22 paid jobs booked in 34 days from one focused Google Search campaign and one clear landing page.</figcaption>
+          </figure>
         </div>
 
-        <div class="up-claim-card">
-          <div id="claimBox">
-            <form class="up-form" id="upsellClaimForm" novalidate>
-              <div class="up-field">
-                <label for="upBusiness">Business name &amp; town</label>
-                <input id="upBusiness" name="business" type="text" placeholder="e.g. Oakridge Roofing, Exeter" required />
-              </div>
-              <div class="up-field">
-                <label for="upPhone">Phone or WhatsApp</label>
-                <input id="upPhone" name="phone" type="tel" placeholder="e.g. 07700 900123" required />
-              </div>
-              <div class="up-field">
-                <label for="upEmail">Email address</label>
-                <input id="upEmail" name="email" type="email" placeholder="you@yourtrade.co.uk" required />
-              </div>
-              <p class="up-error" id="upError" hidden></p>
-              <button class="btn btn--primary up-submit" type="submit">Reserve my &pound;850 New Year spot &rarr;</button>
-              <button class="up-pass-btn" type="button" id="passBtn">No thanks, I only want my free breakdown</button>
-            </form>
+        <div class="founder-note reveal" style="margin-top:40px;">
+          <div class="founder-avatars">
+            <img src="../assets/img/dominique-matched.jpg" alt="Dominique Fardo" loading="lazy" />
+            <img src="../assets/img/august-matched.jpg" alt="August Nikolai Kvitberg" loading="lazy" />
           </div>
-
-          <div class="up-confirm" id="claimConfirm" hidden>
-            <span class="up-confirm__tag">Spot requested</span>
-            <h3 class="h3">Your &pound;850 New Year bundle request is logged.</h3>
-            <p class="body" id="claimConfirmText"></p>
-          </div>
-
-          <div class="up-confirm" id="passConfirm" hidden>
-            <span class="up-confirm__tag up-confirm__tag--muted">No problem</span>
-            <h3 class="h3">Your town breakdown is still on its way.</h3>
-            <p class="body">Nothing else will be booked. Read your breakdown when it lands, and reply if you ever want us to fix the gap.</p>
+          <div>
+            <p class="kicker" style="margin-bottom:6px;">Straight from Dominique &amp; August</p>
+            <p style="margin:0;font-size:0.98rem;color:var(--text-light);">We keep this New Year bundle to one trades business per town so we are never ranking two competitors against each other. If you want your town locked in, claim it above. If you would rather read your free breakdown first, we will still send it with zero hard feelings.</p>
+            <div class="founder-sig-row">
+              <svg width="136" height="28" viewBox="0 0 136 28" fill="none" aria-label="Dominique and August signature">
+                <path d="M4 20 C12 6, 22 6, 20 18 C19 23, 28 11, 35 16 C40 20, 46 10, 54 16 C60 20, 65 13, 72 16" stroke="#12100e" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+                <path d="M84 20 C90 7, 98 8, 99 18 C100 22, 108 11, 114 16 C120 20, 126 12, 132 15" stroke="#c23d0d" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+              </svg>
+              <div>
+                <div class="sig-names">Dominique Fardo &amp; August Nikolai Kvitberg</div>
+                <div class="sig-role">Co-founders, The Anti-Agency</div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="aa-footer">
-    <div class="container aa-footer__inner">
-      <div class="aa-footer__brand">
-        <a class="aa-brand" href="../homepage/index.html"><span class="aa-brand__dot"></span>The anti-agency</a>
-        <p class="aa-footer__note">Imperial Ink Consulting &middot; Kvitberg Marketing &middot; Elyra Consulting</p>
-      </div>
-      <div class="aa-footer__links">
-        <a href="mailto:hello@theantiagency.marketing">hello@theantiagency.marketing</a>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="brand"><span class="brand-dot" aria-hidden="true"></span>The Anti-Agency</div>
+      <div class="footer-links">
+        <a href="../homepage/">Homepage</a>
+        <a href="../lead-magnet/">Back to Step 1</a>
         <a href="../homepage/terms.html">Terms</a>
         <a href="../homepage/privacy.html">Privacy</a>
       </div>

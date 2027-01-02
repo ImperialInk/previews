@@ -1,64 +1,41 @@
-/* Step 2 Upsell — Personalize from Step 1 + Claim/Pass states */
+/* Step 2 Upsell — Zero Forms, Direct Claim/Pass Decision + URL Personalization */
 (() => {
   const params = new URLSearchParams(window.location.search);
-  const business = params.get('business');
-  const town = params.get('town');
+  const business = params.get('business') || '';
+  const trade = params.get('trade') || '';
+  const town = params.get('town') || '';
 
   const greeting = document.getElementById('upGreeting');
-  const upBusiness = document.getElementById('upBusiness');
-  if (business && town && greeting) {
-    greeting.textContent = 'Step 2 of 2 · Breakdown queued for ' + business + ' (' + town + ')';
-  }
-  if (business && upBusiness) {
-    upBusiness.value = town ? business + ', ' + town : business;
-  }
+  const claimCopy = document.getElementById('upClaimCopy');
+  const mailLink = document.getElementById('upMailLink');
 
-  const form = document.getElementById('upsellClaimForm');
-  const errEl = document.getElementById('upError');
-  const claimBox = document.getElementById('claimBox');
-  const claimConfirm = document.getElementById('claimConfirm');
-  const claimConfirmText = document.getElementById('claimConfirmText');
-  const passConfirm = document.getElementById('passConfirm');
-  const passBtn = document.getElementById('passBtn');
-  const heroPassLink = document.getElementById('heroPassLink');
-
-  function showPass() {
-    if (claimBox) claimBox.hidden = true;
-    if (claimConfirm) claimConfirm.hidden = true;
-    if (passConfirm) {
-      passConfirm.hidden = false;
-      passConfirm.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  if (business && town) {
+    if (greeting) greeting.textContent = 'Step 2 of 2 · Your free breakdown for ' + business + ' (' + town + ') is queued.';
+    if (claimCopy) claimCopy.textContent = 'We only take one ' + (trade || 'trades') + ' business in ' + town + '. Click below to confirm ' + town + ' is open for ' + business + ' at the £850 New Year bundle rate.';
+    if (mailLink) {
+      const subj = encodeURIComponent('New Year Bundle £850 - ' + business + ' (' + town + ')');
+      const body = encodeURIComponent('Hi Dominique, I want to check if ' + town + ' is open for ' + business + ' (' + (trade || 'trade') + ') on the £850 New Year bundle.');
+      mailLink.href = 'mailto:contact@imperialinkconsulting.com?subject=' + subj + '&body=' + body;
     }
   }
 
-  if (passBtn) passBtn.addEventListener('click', showPass);
-  if (heroPassLink) {
-    heroPassLink.addEventListener('click', (e) => {
-      e.preventDefault();
-      showPass();
+  const claimBtn = document.getElementById('upClaimBtn');
+  const passBtn = document.getElementById('upPassBtn');
+  const claimPanel = document.getElementById('upClaimPanel');
+  const passPanel = document.getElementById('upPassPanel');
+
+  if (claimBtn && claimPanel) {
+    claimBtn.addEventListener('click', () => {
+      passPanel && passPanel.classList.remove('is-visible');
+      claimPanel.classList.add('is-visible');
+      claimPanel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     });
   }
 
-  if (!form) return;
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    errEl.hidden = true;
-
-    const biz = form.business.value.trim();
-    const phone = form.phone.value.trim();
-    const email = form.email.value.trim();
-
-    if (!biz || !phone || !email || !email.includes('@')) {
-      errEl.textContent = 'Please enter your business & town, phone or WhatsApp, and a valid email.';
-      errEl.hidden = false;
-      return;
-    }
-
-    claimBox.hidden = true;
-    passConfirm.hidden = true;
-    claimConfirm.hidden = false;
-    claimConfirmText.textContent =
-      'Dominique and August have logged your £850 New Year bundle request for ' +
-      biz + ' and will confirm town availability via ' + phone + ' / ' + email + '.';
-  });
+  if (passBtn && passPanel) {
+    passBtn.addEventListener('click', () => {
+      claimPanel && claimPanel.classList.remove('is-visible');
+      passPanel.classList.add('is-visible');
+    });
+  }
 })();

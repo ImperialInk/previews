@@ -1,94 +1,63 @@
-/* Direct-Sales VSL (£850 New Year Bundle) — Chapter Preview + 4-Step Qualification Wizard */
+/* Direct-Sales VSL — Honest Chapter Switcher + Town Availability Check */
 (() => {
-  const chapBtns = Array.from(document.querySelectorAll('.vsl-chap'));
-  const activeLabel = document.getElementById('vslActiveChapter');
-  const progressFill = document.getElementById('vslProgressFill');
-  const playBtn = document.getElementById('vslPlayBtn');
-  let chapIdx = 0;
-
-  function selectChapter(idx) {
-    chapIdx = idx % chapBtns.length;
-    chapBtns.forEach((b, i) => b.classList.toggle('is-active', i === chapIdx));
-    const current = chapBtns[chapIdx];
-    if (current && activeLabel && progressFill) {
-      activeLabel.textContent = current.getAttribute('data-label') || '';
-      progressFill.style.width = (current.getAttribute('data-pct') || '25') + '%';
+  const chapters = [
+    {
+      title: '01. Why your own phone hides the three competitors taking your calls',
+      desc: 'When you search your trade from your own phone, Google personalises the map to your location and history. We pull your town from a neutral UK search so you see the exact three names homeowners actually ring.'
+    },
+    {
+      title: '02. How Google Maps and ChatGPT pick who to recommend',
+      desc: 'Google Maps weighs primary categories, service relevance, reviews and consistent UK citations. ChatGPT cross-checks your site, directories and real proof before naming a shortlist. We align both at the same time.'
+    },
+    {
+      title: '03. What we build for £850 flat with no tie-in contract running in the background',
+      desc: 'Instead of paying £800+ a month for slow agency tweaks, you get the full Google Local SEO and AI Search (GEO) build in one flat New Year package, backed by our plain promise: top three on Google Maps in your town, or you do not pay.'
     }
-  }
+  ];
 
-  chapBtns.forEach((btn, idx) => btn.addEventListener('click', () => selectChapter(idx)));
-  if (playBtn) playBtn.addEventListener('click', () => selectChapter(chapIdx + 1));
+  const btns = Array.from(document.querySelectorAll('.vsl-chap-btn'));
+  const titleEl = document.getElementById('vslChapterTitle');
+  const descEl = document.getElementById('vslChapterDesc');
 
-  // 4-step qualification wizard
-  const form = document.getElementById('vslQualifyForm');
-  const steps = Array.from(document.querySelectorAll('[data-wiz-step]'));
-  const stepLabel = document.getElementById('wizStepLabel');
-  const wizProgress = document.getElementById('wizProgress');
-  const errEl = document.getElementById('wizError');
-  const backBtn = document.getElementById('wizBack');
-  const nextBtn = document.getElementById('wizNext');
-  const submitBtn = document.getElementById('wizSubmit');
-  const doneBox = document.getElementById('wizDone');
-  const doneText = document.getElementById('wizDoneText');
-  let stepIdx = 0;
-
-  function renderStep() {
-    steps.forEach((s, i) => { s.hidden = i !== stepIdx; });
-    stepLabel.textContent = 'Question ' + (stepIdx + 1) + ' of ' + steps.length;
-    wizProgress.style.width = ((stepIdx + 1) / steps.length) * 100 + '%';
-    backBtn.hidden = stepIdx === 0;
-    nextBtn.hidden = stepIdx === steps.length - 1;
-    submitBtn.hidden = stepIdx !== steps.length - 1;
-    errEl.hidden = true;
-  }
-
-  function validateStep() {
-    const inputs = Array.from(steps[stepIdx].querySelectorAll('input[required]'));
-    for (const inp of inputs) {
-      const val = inp.value.trim();
-      if (!val || (inp.type === 'email' && !val.includes('@'))) {
-        errEl.textContent = 'Please complete this field before continuing.';
-        errEl.hidden = false;
-        inp.focus();
-        return false;
+  btns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const idx = Number(btn.getAttribute('data-chap') || 0);
+      btns.forEach((b, i) => b.classList.toggle('is-active', i === idx));
+      if (chapters[idx]) {
+        if (titleEl) titleEl.textContent = chapters[idx].title;
+        if (descEl) descEl.textContent = chapters[idx].desc;
       }
-    }
-    return true;
-  }
-
-  if (nextBtn) {
-    nextBtn.addEventListener('click', () => {
-      if (!validateStep()) return;
-      stepIdx = Math.min(stepIdx + 1, steps.length - 1);
-      renderStep();
     });
-  }
+  });
 
-  if (backBtn) {
-    backBtn.addEventListener('click', () => {
-      stepIdx = Math.max(stepIdx - 1, 0);
-      renderStep();
-    });
-  }
+  const form = document.getElementById('vslForm');
+  const err = document.getElementById('vslErr');
+  const res = document.getElementById('vslResult');
+  const resBody = document.getElementById('vslResultBody');
+  const mailLink = document.getElementById('vslMailLink');
 
   if (form) {
     form.addEventListener('submit', (e) => {
       e.preventDefault();
-      if (!validateStep()) return;
-      const trade = form.trade.value.trim();
-      const town = form.town.value.trim();
-      const biz = form.business.value.trim();
-      const phone = form.phone.value.trim();
-      const email = form.email.value.trim();
+      const fd = new FormData(form);
+      const business = String(fd.get('business') || '').trim();
+      const trade = String(fd.get('trade') || '').trim();
+      const town = String(fd.get('town') || '').trim();
+      const email = String(fd.get('email') || '').trim();
 
-      form.hidden = true;
-      doneBox.hidden = false;
-      doneText.textContent =
-        'Dominique and August are checking if ' + trade + ' in ' + town +
-        ' is open for the £850 New Year bundle and will reach out to ' +
-        biz + ' (' + phone + ' / ' + email + ').';
+      if (!business || !trade || !town || !email || !email.includes('@')) {
+        err.textContent = 'Please fill in your business name, main trade, town and email.';
+        err.classList.add('is-visible');
+        return;
+      }
+
+      err.classList.remove('is-visible');
+      resBody.textContent = 'We are checking whether ' + town + ' is open for ' + business + ' (' + trade + ') on the £850 New Year bundle and will reply to ' + email + '.';
+      const subj = encodeURIComponent('£850 New Year Bundle Availability - ' + business + ' (' + town + ')');
+      const body = encodeURIComponent('Hi Dominique, please check if ' + town + ' is open for ' + business + ' (' + trade + ').');
+      mailLink.href = 'mailto:contact@imperialinkconsulting.com?subject=' + subj + '&body=' + body;
+      form.style.display = 'none';
+      res.classList.add('is-visible');
     });
   }
-
-  renderStep();
 })();

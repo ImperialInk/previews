@@ -1,0 +1,457 @@
+[hidden] { display: none !important; }
+
+/* Direct-Sales VSL (£850 New Year Bundle) — Clean Nightshift Layout */
+.vsl-hero {
+  position: relative;
+  padding: calc(var(--header-h) + clamp(32px, 4.5vw, 56px)) 0 clamp(56px, 7vw, 84px);
+  overflow: hidden;
+}
+
+.vsl-hero__glow {
+  top: -140px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.vsl-hero__wrap {
+  position: relative;
+  z-index: 2;
+  max-width: 960px;
+}
+
+.vsl-hero__head {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.vsl-hero__h1 {
+  font-size: clamp(2.1rem, 4.2vw, 3.6rem);
+  margin-bottom: 14px;
+}
+
+.vsl-hero__lead {
+  max-width: 680px;
+  margin: 0 auto 20px;
+  color: var(--ink-85);
+}
+
+.vsl-price-bar {
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 10px 20px;
+  border-radius: 14px;
+  background: var(--bg-card);
+  border: 1px solid rgba(52, 211, 153, 0.28);
+}
+
+.vsl-price-old {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--red);
+  text-decoration: line-through;
+  text-decoration-thickness: 2.5px;
+}
+
+.vsl-price-new {
+  font-family: var(--font-display);
+  font-size: 1.95rem;
+  font-weight: 800;
+  color: var(--green);
+  line-height: 1;
+}
+
+.vsl-price-old--sm { font-size: 1.05rem; }
+.vsl-price-new--sm { font-size: 1.35rem; }
+
+.vsl-price-meta {
+  font-size: 0.9rem;
+  color: var(--ink-85);
+}
+
+/* Honest Founder Video Stage */
+.vsl-stage {
+  background: var(--bg-card);
+  border: 1px solid rgba(243, 238, 230, 0.16);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.62);
+}
+
+.vsl-stage__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--ink-08);
+  font-size: 0.82rem;
+  color: var(--ink-70);
+}
+
+.vsl-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.vsl-badge--green {
+  background: rgba(52, 211, 153, 0.14);
+  color: var(--green);
+}
+
+.vsl-stage__body {
+  padding: clamp(40px, 6vw, 72px) 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 18px;
+  background: radial-gradient(circle at 50% 40%, rgba(255, 90, 31, 0.14), transparent 68%), #0e0c0a;
+}
+
+.vsl-play {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #0b0a09;
+  font-size: 1.5rem;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 0 0 12px rgba(255, 90, 31, 0.15);
+  transition: transform 0.2s ease;
+}
+
+.vsl-play:hover { transform: scale(1.06); }
+
+.vsl-stage__active {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.1rem, 2vw, 1.4rem);
+  font-weight: 700;
+  max-width: 580px;
+}
+
+.vsl-progress {
+  width: min(460px, 100%);
+  height: 4px;
+  background: var(--ink-15);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.vsl-progress span {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+  transition: width 0.25s ease;
+}
+
+.vsl-chapters {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid var(--ink-08);
+}
+
+.vsl-chap {
+  padding: 13px 12px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink-70);
+  border-right: 1px solid var(--ink-08);
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.vsl-chap:last-child { border-right: 0; }
+.vsl-chap.is-active, .vsl-chap:hover {
+  background: rgba(255, 90, 31, 0.1);
+  color: var(--ink);
+}
+
+.vsl-hero__cta {
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.vsl-hero__note {
+  font-size: 0.84rem;
+  color: var(--ink-70);
+}
+
+/* Section 2: Inside the Build */
+.vsl-inside-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(28px, 4.5vw, 56px);
+  align-items: start;
+}
+
+.vsl-inside-lead {
+  margin: 14px 0 22px;
+  color: var(--ink-70);
+}
+
+.vsl-deliverables {
+  list-style: none;
+  margin: 0 0 22px;
+  padding: 0;
+  display: grid;
+  gap: 14px;
+  color: var(--ink-85);
+}
+
+.vsl-deliverables li {
+  padding-left: 18px;
+  position: relative;
+  font-size: 0.96rem;
+}
+
+.vsl-deliverables li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 9px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.vsl-mini-compare {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px;
+  border-radius: 12px;
+  background: var(--bg-card);
+  border: 1px solid var(--ink-15);
+  font-size: 0.92rem;
+}
+
+.vsl-screens {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.vsl-screen { margin: 0; }
+.vsl-screen .screen-plane img {
+  max-height: 360px;
+  object-fit: cover;
+  object-position: top;
+}
+
+/* Section 3: Proof + Founders */
+.vsl-section-head {
+  max-width: 720px;
+  margin-bottom: clamp(26px, 3.5vw, 40px);
+}
+
+.vsl-proof-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(20px, 3vw, 32px);
+}
+
+.vsl-case {
+  background: var(--bg-card);
+  border: 1px solid var(--ink-15);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.vsl-case__photo {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.vsl-case__logo-bar {
+  padding: 22px 24px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.vsl-case__logo-bar img { height: 34px; width: auto; }
+.vsl-case__logo-bar span {
+  font-size: 0.74rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.vsl-case__body {
+  padding: 22px 24px 26px;
+  display: grid;
+  gap: 12px;
+}
+
+.vsl-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  padding: 12px 0;
+  border-top: 1px solid var(--ink-08);
+  border-bottom: 1px solid var(--ink-08);
+}
+
+.vsl-stats strong { display: block; font-family: var(--font-display); font-size: 1.1rem; }
+.vsl-stats span { font-size: 0.76rem; color: var(--ink-70); }
+
+.vsl-founders {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.vsl-founder {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--bg-card);
+  border: 1px solid var(--ink-08);
+}
+
+.vsl-founder img {
+  width: 58px;
+  height: 72px;
+  border-radius: 9px;
+  object-fit: cover;
+  object-position: center 20%;
+  flex-shrink: 0;
+}
+
+.vsl-founder strong { display: block; font-family: var(--font-display); font-size: 1rem; }
+.vsl-founder span { display: block; font-size: 0.82rem; color: var(--ink-70); margin-top: 2px; }
+
+/* Section 4: 4-Step Wizard */
+.vsl-wiz-wrap { max-width: 780px; }
+.vsl-wiz-head { text-align: center; margin-bottom: 28px; }
+.vsl-wiz-head .lead { margin-top: 12px; color: var(--ink); }
+
+.vsl-wiz-card {
+  background: var(--bg-card);
+  border: 1px solid rgba(243, 238, 230, 0.16);
+  border-radius: var(--radius);
+  padding: clamp(24px, 3.5vw, 36px);
+}
+
+.vsl-wiz-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 22px;
+  font-size: 0.82rem;
+  color: var(--ink-70);
+}
+
+.vsl-wiz-track {
+  flex: 1;
+  height: 4px;
+  background: var(--ink-15);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.vsl-wiz-track span {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+  transition: width 0.25s ease;
+}
+
+.vsl-step .h3 { margin-bottom: 18px; }
+
+.vsl-field-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.vsl-field { display: grid; gap: 6px; }
+.vsl-field label { font-size: 0.82rem; color: var(--ink-70); }
+.vsl-field input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--ink-15);
+  background: #0d0c0a;
+  color: var(--ink);
+  font: inherit;
+}
+
+.vsl-field input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.vsl-radios { display: grid; gap: 10px; }
+.vsl-radios label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--ink-15);
+  background: #0d0c0a;
+  cursor: pointer;
+}
+
+.vsl-wiz-nav {
+  margin-top: 22px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.vsl-error {
+  margin: 14px 0 0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: rgba(255, 69, 58, 0.12);
+  border: 1px solid rgba(255, 69, 58, 0.35);
+  color: #ffb4ae;
+  font-size: 0.86rem;
+}
+
+.vsl-done { display: grid; gap: 12px; }
+
+@media (max-width: 960px) {
+  .vsl-inside-grid,
+  .vsl-proof-grid,
+  .vsl-founders {
+    grid-template-columns: 1fr;
+  }
+  .vsl-chapters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .aa-step-tag { display: none; }
+}
+
+@media (max-width: 560px) {
+  .vsl-screens,
+  .vsl-field-row,
+  .vsl-chapters {
+    grid-template-columns: 1fr;
+  }
+  .vsl-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

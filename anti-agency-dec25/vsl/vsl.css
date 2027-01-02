@@ -1,457 +1,198 @@
-[hidden] { display: none !important; }
+/* Direct-Sales VSL (£850 New Year Bundle) — Warm Screening Room + Editorial Cream Paper */
 
-/* Direct-Sales VSL (£850 New Year Bundle) — Clean Nightshift Layout */
 .vsl-hero {
-  position: relative;
-  padding: calc(var(--header-h) + clamp(32px, 4.5vw, 56px)) 0 clamp(56px, 7vw, 84px);
-  overflow: hidden;
+  padding: 64px 0 80px;
+  background: radial-gradient(circle at 50% 0%, rgba(255, 90, 31, 0.11), transparent 54%), var(--hearth);
 }
 
-.vsl-hero__glow {
-  top: -140px;
-  left: 50%;
-  transform: translateX(-50%);
-}
-
-.vsl-hero__wrap {
-  position: relative;
-  z-index: 2;
-  max-width: 960px;
-}
-
-.vsl-hero__head {
+.vsl-hero-top {
   text-align: center;
-  margin-bottom: 28px;
+  max-width: 840px;
+  margin: 0 auto;
 }
 
-.vsl-hero__h1 {
-  font-size: clamp(2.1rem, 4.2vw, 3.6rem);
-  margin-bottom: 14px;
-}
-
-.vsl-hero__lead {
-  max-width: 680px;
-  margin: 0 auto 20px;
-  color: var(--ink-85);
-}
+.vsl-hero-top .hairline { margin: 22px auto; }
+.vsl-hero-top .lead { margin: 0 auto; }
 
 .vsl-price-bar {
   display: inline-flex;
-  align-items: baseline;
-  justify-content: center;
+  align-items: center;
+  gap: 16px;
   flex-wrap: wrap;
-  gap: 12px;
-  padding: 10px 20px;
-  border-radius: 14px;
-  background: var(--bg-card);
-  border: 1px solid rgba(52, 211, 153, 0.28);
+  justify-content: center;
+  margin-top: 26px;
+  padding: 14px 24px;
+  border-radius: var(--radius);
+  background: var(--hearth-2);
+  border: 1px solid var(--rule-dark);
 }
 
-.vsl-price-old {
-  font-family: var(--font-display);
-  font-size: 1.35rem;
-  font-weight: 700;
-  color: var(--red);
-  text-decoration: line-through;
-  text-decoration-thickness: 2.5px;
+.vsl-price-note {
+  font-size: 0.88rem;
+  color: var(--muted-dark);
+  text-align: left;
 }
 
-.vsl-price-new {
-  font-family: var(--font-display);
-  font-size: 1.95rem;
-  font-weight: 800;
-  color: var(--green);
-  line-height: 1;
-}
-
-.vsl-price-old--sm { font-size: 1.05rem; }
-.vsl-price-new--sm { font-size: 1.35rem; }
-
-.vsl-price-meta {
-  font-size: 0.9rem;
-  color: var(--ink-85);
-}
-
-/* Honest Founder Video Stage */
+/* Honest Founder Briefing Placeholder (never fakes a video) */
 .vsl-stage {
-  background: var(--bg-card);
-  border: 1px solid rgba(243, 238, 230, 0.16);
+  max-width: 920px;
+  margin: 36px auto 0;
+  background: var(--ink-dark);
+  border: 1px solid var(--rule-dark);
   border-radius: var(--radius);
   overflow: hidden;
-  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.62);
 }
 
-.vsl-stage__top {
+.vsl-stage-head {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  padding: 14px 20px;
-  border-bottom: 1px solid var(--ink-08);
-  font-size: 0.82rem;
-  color: var(--ink-70);
-}
-
-.vsl-badge {
-  display: inline-block;
-  padding: 4px 10px;
-  border-radius: 999px;
-  background: var(--accent-soft);
-  color: var(--accent);
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.1em;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 14px 22px;
+  background: var(--hearth-2);
+  border-bottom: 1px solid var(--rule-dark);
+  font-size: 0.76rem;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
 }
 
-.vsl-badge--green {
-  background: rgba(52, 211, 153, 0.14);
-  color: var(--green);
+.vsl-status-tag {
+  color: var(--accent);
+  font-weight: 600;
 }
 
-.vsl-stage__body {
-  padding: clamp(40px, 6vw, 72px) 24px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  gap: 18px;
-  background: radial-gradient(circle at 50% 40%, rgba(255, 90, 31, 0.14), transparent 68%), #0e0c0a;
-}
-
-.vsl-play {
-  width: 72px;
-  height: 72px;
-  border-radius: 50%;
-  background: var(--accent);
-  color: #0b0a09;
-  font-size: 1.5rem;
+.vsl-stage-body {
   display: grid;
-  place-items: center;
-  box-shadow: 0 0 0 12px rgba(255, 90, 31, 0.15);
-  transition: transform 0.2s ease;
+  grid-template-columns: 220px 1fr;
+  gap: 28px;
+  align-items: center;
+  padding: 36px 32px;
+  background:
+    linear-gradient(135deg, rgba(255, 90, 31, 0.06), transparent 55%),
+    var(--ink-dark);
 }
 
-.vsl-play:hover { transform: scale(1.06); }
-
-.vsl-stage__active {
-  margin: 0;
-  font-family: var(--font-display);
-  font-size: clamp(1.1rem, 2vw, 1.4rem);
-  font-weight: 700;
-  max-width: 580px;
+.vsl-host-pair {
+  display: flex;
+  align-items: center;
 }
 
-.vsl-progress {
-  width: min(460px, 100%);
-  height: 4px;
-  background: var(--ink-15);
+.vsl-thumb {
+  width: 100%;
+  aspect-ratio: 16 / 10;
   border-radius: 4px;
   overflow: hidden;
+  border: 1px solid var(--rule-dark);
+}
+.vsl-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.84) sepia(0.12);
 }
 
-.vsl-progress span {
-  display: block;
-  height: 100%;
-  background: var(--accent);
-  transition: width 0.25s ease;
+.vsl-chapter-title {
+  margin: 0 0 8px;
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(1.55rem, 2.5vw, 2.1rem);
+  line-height: 1.15;
+  color: var(--paper);
+}
+
+.vsl-chapter-desc {
+  margin: 0;
+  font-size: 0.94rem;
+  color: var(--muted-dark);
 }
 
 .vsl-chapters {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  border-top: 1px solid var(--ink-08);
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--rule-dark);
 }
 
-.vsl-chap {
-  padding: 13px 12px;
-  font-size: 0.82rem;
+.vsl-chap-btn {
+  appearance: none;
+  background: transparent;
+  border: none;
+  border-right: 1px solid var(--rule-dark);
+  padding: 18px 20px;
+  text-align: left;
+  cursor: pointer;
+  color: var(--muted-dark);
+  font-family: var(--font-sans);
+  transition: background-color 300ms var(--ease), color 300ms var(--ease);
+}
+
+.vsl-chap-btn:last-child { border-right: none; }
+.vsl-chap-btn:hover { background: rgba(243, 238, 230, 0.04); color: var(--paper); }
+
+.vsl-chap-btn.is-active {
+  background: rgba(255, 90, 31, 0.10);
+  color: var(--paper);
+  box-shadow: inset 0 2px 0 var(--accent);
+}
+
+.vsl-chap-num {
+  display: block;
+  font-size: 0.7rem;
   font-weight: 600;
-  color: var(--ink-70);
-  border-right: 1px solid var(--ink-08);
-  transition: background 0.2s ease, color 0.2s ease;
+  letter-spacing: 0.16em;
+  color: var(--accent);
+  margin-bottom: 4px;
 }
 
-.vsl-chap:last-child { border-right: 0; }
-.vsl-chap.is-active, .vsl-chap:hover {
-  background: rgba(255, 90, 31, 0.1);
-  color: var(--ink);
+.vsl-chap-label {
+  font-size: 0.88rem;
+  font-weight: 500;
+  line-height: 1.35;
 }
 
-.vsl-hero__cta {
-  margin-top: 24px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 10px;
-}
-
-.vsl-hero__note {
-  font-size: 0.84rem;
-  color: var(--ink-70);
-}
-
-/* Section 2: Inside the Build */
-.vsl-inside-grid {
+/* Warm Cream Mechanism & Deliverables */
+.vsl-mech-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
-  gap: clamp(28px, 4.5vw, 56px);
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  margin-top: 36px;
+}
+
+.vsl-mech-grid .proof-plate img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: top center;
+  background: #ffffff;
+}
+
+.vsl-deliver-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 32px;
+}
+
+/* Bottom Availability Card */
+.vsl-avail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
   align-items: start;
 }
 
-.vsl-inside-lead {
-  margin: 14px 0 22px;
-  color: var(--ink-70);
-}
-
-.vsl-deliverables {
-  list-style: none;
-  margin: 0 0 22px;
-  padding: 0;
-  display: grid;
-  gap: 14px;
-  color: var(--ink-85);
-}
-
-.vsl-deliverables li {
-  padding-left: 18px;
-  position: relative;
-  font-size: 0.96rem;
-}
-
-.vsl-deliverables li::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 9px;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--accent);
-}
-
-.vsl-mini-compare {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 14px 18px;
-  border-radius: 12px;
-  background: var(--bg-card);
-  border: 1px solid var(--ink-15);
-  font-size: 0.92rem;
-}
-
-.vsl-screens {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
-}
-
-.vsl-screen { margin: 0; }
-.vsl-screen .screen-plane img {
-  max-height: 360px;
-  object-fit: cover;
-  object-position: top;
-}
-
-/* Section 3: Proof + Founders */
-.vsl-section-head {
-  max-width: 720px;
-  margin-bottom: clamp(26px, 3.5vw, 40px);
-}
-
-.vsl-proof-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(20px, 3vw, 32px);
-}
-
-.vsl-case {
-  background: var(--bg-card);
-  border: 1px solid var(--ink-15);
+.vsl-form-card {
+  background: var(--paper-card);
+  color: var(--text-light);
+  border: 1px solid var(--rule-light);
   border-radius: var(--radius);
-  overflow: hidden;
+  padding: 32px;
 }
 
-.vsl-case__photo {
-  width: 100%;
-  height: 210px;
-  object-fit: cover;
-}
-
-.vsl-case__logo-bar {
-  padding: 22px 24px 0;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-
-.vsl-case__logo-bar img { height: 34px; width: auto; }
-.vsl-case__logo-bar span {
-  font-size: 0.74rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--accent);
-  font-weight: 600;
-}
-
-.vsl-case__body {
-  padding: 22px 24px 26px;
-  display: grid;
-  gap: 12px;
-}
-
-.vsl-stats {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 10px;
-  padding: 12px 0;
-  border-top: 1px solid var(--ink-08);
-  border-bottom: 1px solid var(--ink-08);
-}
-
-.vsl-stats strong { display: block; font-family: var(--font-display); font-size: 1.1rem; }
-.vsl-stats span { font-size: 0.76rem; color: var(--ink-70); }
-
-.vsl-founders {
-  margin-top: 24px;
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
-}
-
-.vsl-founder {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  padding: 12px 14px;
-  border-radius: 12px;
-  background: var(--bg-card);
-  border: 1px solid var(--ink-08);
-}
-
-.vsl-founder img {
-  width: 58px;
-  height: 72px;
-  border-radius: 9px;
-  object-fit: cover;
-  object-position: center 20%;
-  flex-shrink: 0;
-}
-
-.vsl-founder strong { display: block; font-family: var(--font-display); font-size: 1rem; }
-.vsl-founder span { display: block; font-size: 0.82rem; color: var(--ink-70); margin-top: 2px; }
-
-/* Section 4: 4-Step Wizard */
-.vsl-wiz-wrap { max-width: 780px; }
-.vsl-wiz-head { text-align: center; margin-bottom: 28px; }
-.vsl-wiz-head .lead { margin-top: 12px; color: var(--ink); }
-
-.vsl-wiz-card {
-  background: var(--bg-card);
-  border: 1px solid rgba(243, 238, 230, 0.16);
-  border-radius: var(--radius);
-  padding: clamp(24px, 3.5vw, 36px);
-}
-
-.vsl-wiz-bar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  margin-bottom: 22px;
-  font-size: 0.82rem;
-  color: var(--ink-70);
-}
-
-.vsl-wiz-track {
-  flex: 1;
-  height: 4px;
-  background: var(--ink-15);
-  border-radius: 4px;
-  overflow: hidden;
-}
-
-.vsl-wiz-track span {
-  display: block;
-  height: 100%;
-  background: var(--accent);
-  transition: width 0.25s ease;
-}
-
-.vsl-step .h3 { margin-bottom: 18px; }
-
-.vsl-field-row {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px;
-}
-
-.vsl-field { display: grid; gap: 6px; }
-.vsl-field label { font-size: 0.82rem; color: var(--ink-70); }
-.vsl-field input {
-  width: 100%;
-  padding: 12px 14px;
-  border-radius: 10px;
-  border: 1px solid var(--ink-15);
-  background: #0d0c0a;
-  color: var(--ink);
-  font: inherit;
-}
-
-.vsl-field input:focus {
-  outline: none;
-  border-color: var(--accent);
-  box-shadow: 0 0 0 3px var(--accent-soft);
-}
-
-.vsl-radios { display: grid; gap: 10px; }
-.vsl-radios label {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 12px 14px;
-  border-radius: 10px;
-  border: 1px solid var(--ink-15);
-  background: #0d0c0a;
-  cursor: pointer;
-}
-
-.vsl-wiz-nav {
-  margin-top: 22px;
-  display: flex;
-  justify-content: space-between;
-  gap: 12px;
-}
-
-.vsl-error {
-  margin: 14px 0 0;
-  padding: 10px 12px;
-  border-radius: 8px;
-  background: rgba(255, 69, 58, 0.12);
-  border: 1px solid rgba(255, 69, 58, 0.35);
-  color: #ffb4ae;
-  font-size: 0.86rem;
-}
-
-.vsl-done { display: grid; gap: 12px; }
-
-@media (max-width: 960px) {
-  .vsl-inside-grid,
-  .vsl-proof-grid,
-  .vsl-founders {
-    grid-template-columns: 1fr;
-  }
-  .vsl-chapters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .aa-step-tag { display: none; }
-}
-
-@media (max-width: 560px) {
-  .vsl-screens,
-  .vsl-field-row,
-  .vsl-chapters {
-    grid-template-columns: 1fr;
-  }
-  .vsl-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 900px) {
+  .vsl-stage-body { grid-template-columns: 1fr; gap: 18px; padding: 24px; }
+  .vsl-chapters { grid-template-columns: 1fr; }
+  .vsl-chap-btn { border-right: none; border-bottom: 1px solid var(--rule-dark); }
+  .vsl-chap-btn:last-child { border-bottom: none; }
+  .vsl-mech-grid, .vsl-deliver-list, .vsl-avail-grid { grid-template-columns: 1fr; gap: 24px; }
+  .vsl-hero { padding: 48px 0 56px; }
 }
