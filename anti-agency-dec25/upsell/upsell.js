@@ -10,7 +10,7 @@
   const mailLink = document.getElementById('upMailLink');
 
   if (business && town) {
-    if (greeting) greeting.textContent = 'Step 2 of 2 · Your free breakdown for ' + business + ' (' + town + ') is queued.';
+    if (greeting) greeting.textContent = 'Your free breakdown for ' + business + ' in ' + town + ' is queued.';
     if (claimCopy) claimCopy.textContent = 'We only take one ' + (trade || 'trades') + ' business in ' + town + '. Click below to confirm ' + town + ' is open for ' + business + ' at the £850 New Year bundle rate.';
     if (mailLink) {
       const subj = encodeURIComponent('New Year Bundle £850 - ' + business + ' (' + town + ')');

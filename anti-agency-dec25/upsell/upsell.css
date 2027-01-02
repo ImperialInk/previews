@@ -159,3 +159,41 @@
 @media (max-width: 960px) {
   .up-mobile-price { display: flex; align-items: baseline; gap: 12px; }
 }
+
+.danny-proof figure { margin: 0; }
+.danny-proof img { width: 100%; aspect-ratio: 10 / 7; object-fit: contain; background: var(--paper-2); }
+.danny-proof img[src*="dannys-storefront"] { object-fit: cover; }
+
+.up-hero .display-h1 {font-size:clamp(2.8rem,4.6vw,4.15rem);}
+.up-guarantee {display:block;}
+
+.danny-proof { align-items:start; }
+.danny-proof img, .danny-proof img[src*="dannys-storefront"] { aspect-ratio: 460 / 442; object-fit: cover; object-position: center; }
+.danny-proof img[src*="zurich-maps"] { object-fit: contain; }
+
+/* Final layout corrections for the revised headlines and proof */
+@media (min-width:961px) {
+ .up-actions { gap:10px; }
+ .up-actions .btn { padding-left:16px; padding-right:16px; font-size:.9rem; white-space:nowrap; }
+}
+
+@media(min-width:961px){.up-actions #upPassBtn{background:transparent;border-color:transparent;padding-left:6px;padding-right:6px;text-decoration:underline;text-underline-offset:4px;}}
+.danny-proof img, .danny-proof img[src*="dannys-storefront"] {aspect-ratio:432 / 380;}
+
+.up-guarantee { padding-right:14px; padding-left:14px; text-align:center; }
+@media (min-width:961px) { .up-guarantee { white-space:normal; text-wrap:balance; } }
+@media (max-width:700px) { .up-hero .display-h1 { font-size:2.65rem; } }
+
+.mob-break { display:none; }
+@media (max-width:700px) {
+ .mob-break { display:inline; }
+ .desk-break { display:none; }
+}
+
+@media (max-width:700px) {
+ .up-hero .display-h1 { font-size:clamp(2.1rem,11vw,2.8rem); }
+}
+
+@media (max-width:700px) {
+ .up-hero .display-h1 { font-size: clamp(30px, 9vw, 42px); }
+}
