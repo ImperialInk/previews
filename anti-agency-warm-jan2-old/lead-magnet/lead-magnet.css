@@ -1,0 +1,178 @@
+/* Step 1 Lead-Magnet — Warm Nightshift + Tactile Cream Form Card */
+
+.lm-hero {
+  padding: 72px 0 80px;
+  background: radial-gradient(circle at 82% 18%, rgba(255, 90, 31, 0.10), transparent 46%), var(--hearth);
+}
+
+.lm-hero-grid {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: 52px;
+  align-items: center;
+}
+
+.lm-bullets {
+  list-style: none;
+  margin: 24px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.lm-bullets li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.95rem;
+  color: var(--paper);
+}
+
+.lm-bullets li::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  margin-top: 9px;
+  flex-shrink: 0;
+}
+
+.lm-form-card {
+  background: var(--paper-card);
+  color: var(--text-light);
+  border: 1px solid rgba(243, 238, 230, 0.22);
+  border-radius: var(--radius);
+  padding: 32px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.34);
+}
+
+.lm-form-card .kicker { color: var(--accent-light); margin-bottom: 8px; }
+
+.lm-form-card h2 {
+  margin: 0 0 18px;
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 1.9rem;
+  line-height: 1.12;
+  color: var(--text-light);
+}
+
+.lm-form-foot {
+  margin: 12px 0 0;
+  font-size: 0.8rem;
+  color: var(--muted-light);
+  text-align: center;
+}
+
+/* Proof Mechanism Spread (Warm Cream Paper) */
+.lm-proof-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  margin-top: 36px;
+}
+
+.lm-proof-grid .proof-plate img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: top center;
+  background: #ffffff;
+}
+
+/* Bottom Form Band */
+.lm-bottom-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 48px;
+  align-items: center;
+}
+
+@media (max-width: 960px) {
+  .lm-hero-grid, .lm-proof-grid, .lm-bottom-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .lm-hero { padding: 48px 0 56px; }
+  .lm-form-card { padding: 24px; }
+}
+
+.lm-hero .display-h1 { font-size: clamp(2.65rem, 4.45vw, 4rem); }
+.lm-hero-grid { grid-template-columns: 1.08fr .92fr; }
+.lm-hero .display-h1 { line-height: 1.06; }
+@media(max-width:700px){
+ .lm-hero { padding-top:32px; }
+ .lm-hero .display-h1 { font-size:2.65rem; }
+ .lm-hero .hairline { margin:16px 0; }
+ .lm-bullets { display:none; }
+ .lm-hero-grid { gap:24px; }
+}
+@media(max-width:960px){.lm-hero-grid{grid-template-columns:1fr;}}
+
+@media (min-width:961px) {
+ .lm-hero .display-h1 { font-size:clamp(2.5rem,4vw,3.6rem); }
+ .lm-hero-grid { grid-template-columns:1.15fr .85fr; gap:40px; }
+}
+@media (min-width:700px) and (max-width:960px) {
+ .lm-hero .display-h1 { font-size:3.6rem; }
+}
+@media (max-width:699px) {
+ .lm-hero .display-h1 { font-size:clamp(2.1rem,10.4vw,2.7rem); }
+}
+
+.mob-break { display:none; }
+@media (max-width:700px) {
+ .mob-break { display:inline; }
+ .desk-break { display:none; }
+}
+
+@media (max-width:700px) {
+ .lm-hero .display-h1 { font-size:clamp(1.9rem,10vw,2.6rem); }
+}
+
+@media (max-width:700px) {
+ .lm-hero .display-h1 { font-size: clamp(30px, 8.7vw, 40px); }
+}
+
+/* Cream and espresso hero */
+.lm-hero {
+ background:#f3eee6;
+ color:#2e1e14;
+ padding:52px 0 56px;
+ border-bottom:1px solid rgba(46,30,20,.12);
+}
+.lm-hero .display-h1 { color:#2e1e14; font-size:clamp(2.6rem,3.9vw,3.55rem); }
+.lm-hero .display-h1 em { color:#9b3c12; }
+.lm-hero .lead { color:#3f2d21; max-width:62ch; }
+.lm-personal {
+ margin:20px 0 0;
+ padding-left:14px;
+ border-left:2px solid #c99c73;
+ color:#4b3628;
+ font-size:.96rem;
+ line-height:1.55;
+}
+.lm-form-card {
+ background:#fffaf2;
+ border-color:rgba(78,49,29,.18);
+ box-shadow:0 18px 45px rgba(88,54,29,.12);
+}
+.lm-hero .kicker, .lm-hero h1.kicker-h1 { color:#a3380e; }
+.lm-form-card h2 { color:#2e1e14; }
+.lm-hero + .sec-pad { padding-top:56px; }
+@media(max-width:960px) {
+ .lm-hero { padding:44px 0; }
+}
+@media(max-width:700px) {
+ .lm-hero { padding:30px 0 36px; }
+ .lm-hero .display-h1 { font-size:clamp(30px,9.2vw,42px); line-height:1.04; }
+ .lm-hero .lead { font-size:1rem; line-height:1.5; }
+ .lm-hero .hairline { margin:14px 0; }
+ .lm-personal { margin-top:14px; font-size:.9rem; }
+ .lm-hero-grid { gap:22px; }
+ .lm-hero + .sec-pad { padding-top:40px; }
+}
+
+@media(max-width:700px) {
+ .lm-hero .display-h1 { font-size:clamp(31px,9.5vw,42px); }
+}

@@ -1,0 +1,210 @@
+/* Step 2 Upsell — Warm Paper Offer Sheet, Zero Forms, One Comparison Box */
+
+.up-status-strip {
+  background: var(--hearth);
+  border-bottom: 1px solid var(--rule-dark);
+  padding: 13px 0;
+  font-size: 0.84rem;
+  color: var(--paper);
+}
+
+.up-status-inner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.up-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--green-dark);
+  flex-shrink: 0;
+}
+
+.up-hero {
+  padding: 68px 0 76px;
+}
+
+.up-hero-grid {
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.up-offer-sheet {
+  background: var(--paper-card);
+  border: 1px solid var(--rule-light);
+  border-top: 3px solid var(--accent-light);
+  border-radius: var(--radius);
+  padding: 32px;
+}
+
+.up-deliverables {
+  list-style: none;
+  margin: 22px 0;
+  padding: 18px 0;
+  border-top: 1px solid var(--rule-light);
+  border-bottom: 1px solid var(--rule-light);
+  display: grid;
+  gap: 11px;
+  font-size: 0.94rem;
+  color: var(--text-light);
+}
+
+.up-deliverables li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.up-deliverables li::before {
+  content: "\2713";
+  color: var(--green-light);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.up-guarantee {
+  padding: 16px 18px;
+  border-radius: var(--radius);
+  background: rgba(21, 128, 61, 0.08);
+  border: 1px solid rgba(21, 128, 61, 0.25);
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--text-light);
+}
+
+.up-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 26px;
+}
+
+.up-decision-panel {
+  display: none;
+  margin-top: 20px;
+  padding: 20px 22px;
+  border-radius: var(--radius);
+  background: var(--paper-card);
+  border: 1px solid rgba(21, 128, 61, 0.35);
+}
+
+.up-decision-panel.is-visible { display: block; }
+
+/* Single Simple Comparison Box */
+.up-compare-box {
+  background: var(--paper-card);
+  border: 1px solid var(--rule-light);
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-top: 32px;
+}
+
+.up-compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.up-compare-table th, .up-compare-table td {
+  padding: 18px 24px;
+  text-align: left;
+  border-bottom: 1px solid var(--rule-light);
+  vertical-align: top;
+}
+
+.up-compare-table tr:last-child td { border-bottom: none; }
+
+.up-compare-table thead th {
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  background: var(--paper-2);
+  color: var(--muted-light);
+}
+
+.up-compare-table thead th.col-aa {
+  background: var(--hearth);
+  color: var(--paper);
+}
+
+.up-compare-table td.col-aa {
+  background: rgba(255, 90, 31, 0.04);
+  font-weight: 500;
+  color: var(--text-light);
+}
+
+.up-proof-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  margin-top: 32px;
+}
+
+@media (max-width: 960px) {
+  .up-hero-grid, .up-proof-row { grid-template-columns: 1fr; gap: 28px; }
+  .up-hero { padding: 48px 0 56px; }
+  .up-compare-table th, .up-compare-table td { padding: 14px 14px; font-size: 0.88rem; }
+}
+
+.up-mobile-price {
+  display: none;
+  margin-top: 18px;
+}
+@media (max-width: 960px) {
+  .up-mobile-price { display: flex; align-items: baseline; gap: 12px; }
+}
+
+.danny-proof figure { margin: 0; }
+.danny-proof img { width: 100%; aspect-ratio: 10 / 7; object-fit: contain; background: var(--paper-2); }
+.danny-proof img[src*="dannys-storefront"] { object-fit: cover; }
+
+.up-hero .display-h1 {font-size:clamp(2.8rem,4.6vw,4.15rem);}
+.up-guarantee {display:block;}
+
+.danny-proof { align-items:start; }
+.danny-proof img, .danny-proof img[src*="dannys-storefront"] { aspect-ratio: 460 / 442; object-fit: cover; object-position: center; }
+.danny-proof img[src*="zurich-maps"] { object-fit: contain; }
+
+/* Final layout corrections for the revised headlines and proof */
+@media (min-width:961px) {
+ .up-actions { gap:10px; }
+ .up-actions .btn { padding-left:16px; padding-right:16px; font-size:.9rem; white-space:nowrap; }
+}
+
+@media(min-width:961px){.up-actions #upPassBtn{background:transparent;border-color:transparent;padding-left:6px;padding-right:6px;text-decoration:underline;text-underline-offset:4px;}}
+.danny-proof img, .danny-proof img[src*="dannys-storefront"] {aspect-ratio:432 / 380;}
+
+.up-guarantee { padding-right:14px; padding-left:14px; text-align:center; }
+@media (min-width:961px) { .up-guarantee { white-space:normal; text-wrap:balance; } }
+@media (max-width:700px) { .up-hero .display-h1 { font-size:2.65rem; } }
+
+.mob-break { display:none; }
+@media (max-width:700px) {
+ .mob-break { display:inline; }
+ .desk-break { display:none; }
+}
+
+@media (max-width:700px) {
+ .up-hero .display-h1 { font-size:clamp(2.1rem,11vw,2.8rem); }
+}
+
+@media (max-width:700px) {
+ .up-hero .display-h1 { font-size: clamp(30px, 9vw, 42px); }
+}
+
+.up-status-strip {
+ background:#eadbc6;
+ color:#3b281c;
+ border-bottom:1px solid rgba(46,30,20,.12);
+}
+.up-status-dot { background:#28733e; }
+.up-hero { background:linear-gradient(120deg,#f3eee6 0%,#f3eee6 55%,#f0dfc8 100%); color:#2e1e14; }
+.up-hero .display-h1 { color:#2e1e14; }
+.up-hero .display-h1 em { color:#9b3c12; }
+.up-offer-sheet { background:#fffaf2; border-color:rgba(78,49,29,.18); border-top-color:var(--accent); box-shadow:0 18px 45px rgba(88,54,29,.10); }

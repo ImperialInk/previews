@@ -1,0 +1,117 @@
+/* Direct-Sales VSL (£850 New Year Bundle) — Warm Screening Room + Editorial Cream Paper */
+
+.vsl-hero {
+  padding: 64px 0 80px;
+  background: radial-gradient(circle at 50% 0%, rgba(255, 90, 31, 0.11), transparent 54%), var(--hearth);
+}
+
+.vsl-hero-top {
+  text-align: center;
+  max-width: 840px;
+  margin: 0 auto;
+}
+
+.vsl-hero-top .hairline { margin: 22px auto; }
+.vsl-hero-top .lead { margin: 0 auto; }
+
+.vsl-price-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 26px;
+  padding: 14px 24px;
+  border-radius: var(--radius);
+  background: var(--hearth-2);
+  border: 1px solid var(--rule-dark);
+}
+
+.vsl-price-note {
+  font-size: 0.88rem;
+  color: var(--muted-dark);
+  text-align: left;
+}
+
+/* Written founder note */
+.vsl-letter {
+  max-width: 820px;
+  margin: 36px auto 0;
+  background: var(--paper);
+  color: var(--text-light);
+  border-radius: var(--radius);
+  padding: 40px 48px;
+}
+.vsl-letter h2 { margin-bottom: 8px; }
+.vsl-byline { margin: 0 0 24px; padding-bottom: 20px; border-bottom: 1px solid var(--rule-light); color: var(--muted-light); font-size: 0.9rem; }
+.vsl-letter-body p { font-size: 1.08rem; line-height: 1.7; margin: 0 0 18px; }
+.vsl-letter-body p:last-child { margin-bottom: 0; }
+@media (max-width: 700px) { .vsl-letter { padding: 24px 20px; } }
+
+/* Warm Cream Mechanism & Deliverables */
+.vsl-mech-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  margin-top: 36px;
+}
+
+.vsl-mech-grid .proof-plate img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: top center;
+  background: #ffffff;
+}
+
+.vsl-deliver-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 32px;
+}
+
+/* Bottom Availability Card */
+.vsl-avail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.vsl-form-card {
+  background: var(--paper-card);
+  color: var(--text-light);
+  border: 1px solid var(--rule-light);
+  border-radius: var(--radius);
+  padding: 32px;
+}
+
+@media (max-width: 900px) {
+  .vsl-mech-grid, .vsl-deliver-list, .vsl-avail-grid { grid-template-columns: 1fr; gap: 24px; }
+  .vsl-hero { padding: 48px 0 56px; }
+}
+
+.danny-proof figure { margin: 0; }
+.danny-proof img { width: 100%; aspect-ratio: 10 / 7; object-fit: contain; background: var(--paper-2); }
+.danny-proof img[src*="dannys-storefront"] { object-fit: cover; }
+
+.danny-proof { align-items:start; }
+.danny-proof img, .danny-proof img[src*="dannys-storefront"] { aspect-ratio: 460 / 442; object-fit: cover; object-position: center; }
+.danny-proof img[src*="zurich-maps"] { object-fit: contain; }
+
+.vsl-price-bar { gap: 12px 20px; }
+.vsl-price-note { display:flex; flex-direction:column; gap:4px; line-height:1.4; }
+.danny-proof img, .danny-proof img[src*="dannys-storefront"] {aspect-ratio:432 / 380;}
+
+.vsl-hero {
+ background:radial-gradient(ellipse at 50% 0%,#f0dcc1 0%,#f3eee6 65%);
+ color:#2e1e14;
+ padding-top:52px;
+}
+.vsl-hero .display-h1 { color:#2e1e14; }
+.vsl-hero .display-h1 em { color:#9b3c12; }
+.vsl-hero .lead { color:#3f2d21; }
+.vsl-price-bar { background:#fffaf2; border-color:rgba(78,49,29,.18); }
+.vsl-price-note { color:#4b3628; }
+.vsl-letter { background:#fffaf2; border:1px solid rgba(78,49,29,.16); box-shadow:0 18px 45px rgba(88,54,29,.10); }
+@media(max-width:700px){ .vsl-hero { padding-top:32px; } }
