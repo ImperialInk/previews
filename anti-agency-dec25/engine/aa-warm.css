@@ -563,28 +563,21 @@ p { max-width: 64ch; }
 .footer-links a { text-decoration: none; }
 .footer-links a:hover { color: var(--text-dark); }
 
-/* Motion (design.md D6: 700ms reveal, 24px rise, 80ms stagger, reduced-motion <120ms) */
-.reveal {
-  opacity: 0;
-  transform: translateY(24px);
-  transition: opacity 700ms var(--ease), transform 700ms var(--ease);
-}
-
-.reveal.is-in {
+/* Motion: content is visible by default, with or without JavaScript. */
+.reveal, .reveal.is-in {
   opacity: 1;
-  transform: translateY(0);
+  transform: none;
 }
-
-.reveal[data-delay="1"] { transition-delay: 80ms; }
-.reveal[data-delay="2"] { transition-delay: 160ms; }
-.reveal[data-delay="3"] { transition-delay: 240ms; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .reveal {
-    opacity: 1 !important;
-    transform: none !important;
-    transition: opacity 100ms linear !important;
-  }
-  .btn, .nav-links a { transition-duration: 100ms !important; }
 }
+
+/* Warm first screen across all four pages */
+.site-header {
+ background: rgba(243,238,230,.97);
+ border-bottom-color: rgba(46,30,20,.14);
+}
+.site-header .brand { color:#2e1e14; }
+.site-header .nav-links, .site-header .step-pill { color:#4b3628; }
+.site-header .nav-links a:hover { color:#9d330b; }

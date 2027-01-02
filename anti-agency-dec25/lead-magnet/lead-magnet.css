@@ -133,3 +133,46 @@
 @media (max-width:700px) {
  .lm-hero .display-h1 { font-size: clamp(30px, 8.7vw, 40px); }
 }
+
+/* Cream and espresso hero */
+.lm-hero {
+ background:#f3eee6;
+ color:#2e1e14;
+ padding:52px 0 56px;
+ border-bottom:1px solid rgba(46,30,20,.12);
+}
+.lm-hero .display-h1 { color:#2e1e14; font-size:clamp(2.6rem,3.9vw,3.55rem); }
+.lm-hero .display-h1 em { color:#9b3c12; }
+.lm-hero .lead { color:#3f2d21; max-width:62ch; }
+.lm-personal {
+ margin:20px 0 0;
+ padding-left:14px;
+ border-left:2px solid #c99c73;
+ color:#4b3628;
+ font-size:.96rem;
+ line-height:1.55;
+}
+.lm-form-card {
+ background:#fffaf2;
+ border-color:rgba(78,49,29,.18);
+ box-shadow:0 18px 45px rgba(88,54,29,.12);
+}
+.lm-hero .kicker, .lm-hero h1.kicker-h1 { color:#a3380e; }
+.lm-form-card h2 { color:#2e1e14; }
+.lm-hero + .sec-pad { padding-top:56px; }
+@media(max-width:960px) {
+ .lm-hero { padding:44px 0; }
+}
+@media(max-width:700px) {
+ .lm-hero { padding:30px 0 36px; }
+ .lm-hero .display-h1 { font-size:clamp(30px,9.2vw,42px); line-height:1.04; }
+ .lm-hero .lead { font-size:1rem; line-height:1.5; }
+ .lm-hero .hairline { margin:14px 0; }
+ .lm-personal { margin-top:14px; font-size:.9rem; }
+ .lm-hero-grid { gap:22px; }
+ .lm-hero + .sec-pad { padding-top:40px; }
+}
+
+@media(max-width:700px) {
+ .lm-hero .display-h1 { font-size:clamp(31px,9.5vw,42px); }
+}

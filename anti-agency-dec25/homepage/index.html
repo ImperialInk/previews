@@ -28,7 +28,16 @@
 
   <main>
     <!-- HERO: Original real craft video, warm Nightshift hearth, no founder photo, no Maps/ChatGPT screenshots -->
-    <section class="hp-hero band-dark">
+    <section class="hp-hero band-paper">
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+        <filter id="warm-workshop" color-interpolation-filters="sRGB">
+          <feComponentTransfer>
+            <feFuncR type="gamma" amplitude="1.08" exponent="0.62" offset="0.03"/>
+            <feFuncG type="gamma" amplitude="1.00" exponent="0.68" offset="0.02"/>
+            <feFuncB type="gamma" amplitude="0.86" exponent="0.76" offset="0.01"/>
+          </feComponentTransfer>
+        </filter>
+      </svg>
       <div class="hp-hero-media" aria-hidden="true">
         <video autoplay muted loop playsinline poster="../assets/video/carpentry-poster.jpg">
           <source src="../assets/video/carpentry-960.mp4" type="video/mp4" />
@@ -98,7 +107,7 @@
             <span class="hp-step-idx">02</span>
             <div>
               <h3>Give visitors a reason to get in touch</h3>
-              <p>Clear services, real photos and the areas you cover help a visitor see that you can do the job.</p>
+              <p>Real photos of your finished work help a visitor see that you can do the job. We put them beside a clear description of your services.</p>
             </div>
           </li>
           <li>
@@ -139,7 +148,7 @@
               <img src="../assets/img/dominique-matched.jpg" alt="Dominique Fardo, co-founder of The Anti-Agency" loading="lazy" />
             </div>
             <div>
-              <p class="hp-founder-role">Local search, AI answers and websites</p>
+              <p class="hp-founder-role">Local search and AI answers</p>
               <h3>Dominique Fardo</h3>
               <p>Gets local service businesses into Google Maps top three and AI shortlists, and rewrites pages so real buyers pick up the phone.</p>
             </div>
@@ -163,7 +172,7 @@
               <img src="../assets/img/imperial-ink.png" alt="Imperial Ink Consulting" loading="lazy" />
             </div>
             <h3>Imperial Ink Consulting</h3>
-            <p>Google Maps rankings, local authority pages and ChatGPT visibility for trades and local businesses.</p>
+            <p>Google Maps rankings and ChatGPT visibility for local service businesses.</p>
           </div>
           <div class="hp-spec-col">
             <div class="hp-spec-logo-wrap">
@@ -243,12 +252,12 @@
 
         <div class="hp-faq-list reveal" data-delay="1">
           <details open>
-            <summary>Will I speak to the founders?</summary>
+            <summary>Will an account manager take over my work?</summary>
             <p>No. Dominique or August takes the first look with you and does the actual build. There is no middle layer between the person you speak with and the person touching your listing or campaigns.</p>
           </details>
           <details>
             <summary>How will I know what you have changed?</summary>
-            <p>We show you your starting position on screen, explain what we would change in plain English and check off each fix in writing. There is no tie-in contract running in the background.</p>
+            <p>We show you your starting position on screen and explain what we would change in plain English. You receive a written record of each fix. There is no tie-in contract running in the background.</p>
           </details>
           <details>
             <summary>Do you only work on Google Maps?</summary>
@@ -256,7 +265,7 @@
           </details>
           <details>
             <summary>What happens on the 20-minute first look?</summary>
-            <p>We pull up your business, your top three local competitors and your site live. You leave with the exact reason buyers are choosing someone else, whether you work with us or hand the notes to your own team.</p>
+            <p>We pull up your website live and compare it with the top three local competitors on Google Maps. You leave with the exact reason buyers are choosing someone else, whether you work with us or hand the notes to your own team.</p>
           </details>
         </div>
       </div>

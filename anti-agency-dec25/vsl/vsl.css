@@ -102,3 +102,16 @@
 .vsl-price-bar { gap: 12px 20px; }
 .vsl-price-note { display:flex; flex-direction:column; gap:4px; line-height:1.4; }
 .danny-proof img, .danny-proof img[src*="dannys-storefront"] {aspect-ratio:432 / 380;}
+
+.vsl-hero {
+ background:radial-gradient(ellipse at 50% 0%,#f0dcc1 0%,#f3eee6 65%);
+ color:#2e1e14;
+ padding-top:52px;
+}
+.vsl-hero .display-h1 { color:#2e1e14; }
+.vsl-hero .display-h1 em { color:#9b3c12; }
+.vsl-hero .lead { color:#3f2d21; }
+.vsl-price-bar { background:#fffaf2; border-color:rgba(78,49,29,.18); }
+.vsl-price-note { color:#4b3628; }
+.vsl-letter { background:#fffaf2; border:1px solid rgba(78,49,29,.16); box-shadow:0 18px 45px rgba(88,54,29,.10); }
+@media(max-width:700px){ .vsl-hero { padding-top:32px; } }
