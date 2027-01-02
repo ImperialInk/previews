@@ -1,0 +1,8 @@
+/* Preview-only additions built from live tokens: two-column comparison and two-up cards. */
+.ii-compare-2{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.ii-compare-2 .col{min-width:0}
+.ii-compare-2 .ranks{width:auto;margin:22px 0 0}
+.ii-compare-2 .col:not(.new){border:1px solid var(--line);border-radius:10px;padding:clamp(22px,2.6vw,40px)}
+.ii-svc.ii-two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.rw-proof .ii-shot-desk img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+@media (max-width:900px){.ii-compare-2,.ii-svc.ii-two{grid-template-columns:1fr}}

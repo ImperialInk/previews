@@ -1,0 +1,122 @@
+/* Scoped to the approved semantic headings and founder photo layout. */
+.ii-page-eyebrow{font-size:var(--eyebrow-size,.75rem);line-height:1.32;font-weight:650;letter-spacing:.12em;margin:0 0 .85rem;color:var(--ink,#f3eee6)}
+.ii-about-figure{margin:0;justify-self:center;width:min(100%,22rem);overflow:hidden;border-radius:12px;border:1px solid var(--line,#473830)}
+.ii-about-figure img{display:block;width:100%;height:auto;max-height:30rem;object-fit:cover;object-position:center 42%}
+.ii-photo-secondary{margin:2rem auto 0;width:min(100%,23rem);border-radius:10px;overflow:hidden;border:1px solid var(--line,#473830)}
+.ii-photo-secondary img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:center}
+@media(max-width:760px){.ii-about-figure{justify-self:start;width:min(70vw,17rem);margin:1.25rem 0 0}.ii-photo-secondary{width:min(78vw,19rem)}}
+
+/* Keep the homepage eyebrow and headline in one grid column. */
+.ii-home-heading{min-width:0}
+.hero:has(.ii-home-heading){height:auto;min-height:max(700px,100svh)}
+.hero .ii-home-heading .hero-title{text-shadow:0 2px 22px rgba(11,10,9,.8)}
+:lang(de) .hero .ii-home-heading .hero-title{font-size:clamp(46px,5.3vw,93px);max-width:17ch}
+.ii-nav-language{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:999px;color:var(--ink);background:#0b0a09b3;white-space:nowrap;font-size:13px;line-height:1;text-decoration:none}
+.ii-nav-language:hover,.ii-nav-language:focus-visible{border-color:var(--acc);outline-offset:3px}
+@media(max-width:1150px){.nav:has(.ii-nav-language) .nav-cta .long{display:none}.nav:has(.ii-nav-language) .nav-cta .short{display:inline}}
+@media(max-width:900px){.hero:has(.ii-home-heading){min-height:max(640px,100svh)}:lang(de) .hero .ii-home-heading .hero-title{font-size:clamp(37px,7.8vw,64px);max-width:18ch}}
+@media(max-width:420px){.nav:has(.ii-nav-language) .nav-cta{display:none}.nav:has(.ii-nav-language) .nav-right{gap:8px}}
+
+/* Let long German labels and email links wrap on phones. */
+@media(max-width:900px){.prog{grid-template-columns:minmax(0,1fr)}.prog>*{min-width:0}.prog-copy{overflow-wrap:anywhere}.site-footer .footer-inner{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}.site-footer .footer-inner>*{min-width:0;overflow-wrap:anywhere}}
+
+@media(max-width:900px){.prog-copy .btn,.hero-side .btn,.g-more,.g-more .tlink{max-inline-size:100%;white-space:normal;overflow-wrap:anywhere}.prog-copy .btn,.hero-side .btn{min-inline-size:0}.prog-copy .btn .arr,.hero-side .btn .arr{flex:none}.hero .cta-row,.prog-copy .cta-row,.g-more{min-width:0}.g-more{width:min(100%,max-content)}.g-more summary{white-space:normal}.hero,.programmes,.guarantee{overflow-x:clip}}
+
+.hero .hero-side .cta-row{flex-wrap:wrap;gap:12px 18px}.hero .hero-side .cta-note{max-inline-size:100%;overflow-wrap:anywhere}
+
+/* Local SEO: NAP, map, five services, About in the nav. */
+.ii-summary{padding:clamp(48px,6vw,88px) 0;border-bottom:1px solid var(--line)}
+.ii-summary .ii-statement{max-width:62ch}
+.ii-cats{margin:0;color:var(--mute);font-size:14px;letter-spacing:.02em}
+.ii-location{padding:clamp(72px,8vw,120px) 0;border-top:1px solid var(--line)}
+.ii-location-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.ii-location-grid:not(:has(.ii-map)){grid-template-columns:minmax(0,42rem)}
+.ii-visit-note{margin:14px 0 0;color:rgba(243,238,230,.84);font-size:17px;line-height:1.65}
+.ii-nap{font-style:normal;color:rgba(243,238,230,.84);font-size:17px;line-height:1.65}
+.ii-nap a,.footer-nap a{text-decoration:underline;text-underline-offset:3px}
+.ii-map{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#161412}
+.ii-map iframe{display:block;width:100%;height:min(420px,70vw);min-height:280px;border:0}
+.footer-nap{margin-top:12px;line-height:1.55;overflow-wrap:anywhere}
+.ii-svc.ii-svc-5{grid-template-columns:repeat(6,minmax(0,1fr));max-width:1100px;margin-inline:auto}
+.ii-svc.ii-svc-5>li{grid-column:span 2;min-width:0}
+.ii-svc.ii-svc-5>li:nth-child(4),.ii-svc.ii-svc-5>li:nth-child(5){grid-column:span 3}
+@media (max-width:1280px){.nav-links{gap:14px;font-size:13px}}
+@media (max-width:900px){
+  .ii-location-grid{grid-template-columns:1fr}
+  .ii-svc.ii-svc-5{grid-template-columns:1fr}
+  .ii-svc.ii-svc-5>li,.ii-svc.ii-svc-5>li:nth-child(4),.ii-svc.ii-svc-5>li:nth-child(5){grid-column:auto}
+}
+
+.policy-copy>section>ul{display:grid;gap:12px}
+.policy-copy>section>.ii-map{max-width:none;margin-top:18px}
+
+.ii-location .h2{margin:0 0 22px}
+
+.ii-home-heading h1.ii-seo-h1{display:block;max-width:36ch;margin:0 0 .8rem;font-size:13px;font-weight:560;letter-spacing:.01em;line-height:1.4;text-transform:none;color:rgba(243,238,230,.82)}
+.hero-side>p.ii-hero-lead{margin:0 0 16px;max-width:38ch;color:rgba(243,238,230,.8);font-size:15px;line-height:1.45;font-weight:400;letter-spacing:0;text-shadow:none}
+.ii-expert-link{padding:clamp(28px,4vw,52px) 0;border-top:1px solid var(--line)}
+.ii-expert-link p{margin:0}
+.ii-expert-link a{color:rgba(243,238,230,.78);font-size:16px;text-decoration:underline;text-underline-offset:3px}
+.ii-expert-link a:hover{color:var(--ink)}
+.policy-copy>section>h3.ii-subhead{font-weight:500;font-size:clamp(22px,2vw,30px);letter-spacing:-.02em;line-height:1.15;color:var(--ink);max-width:62ch}
+
+/* Keep the summary sentence inside the hero, on the same backdrop as the headline. */
+.hero:has(.ii-home-heading){height:auto;min-height:max(700px,100svh);overflow:hidden;margin-bottom:0}
+.hero:has(.ii-home-heading) .hero-media{top:0;right:0;bottom:0;left:0;height:auto}
+.hero:has(.ii-home-heading) .hero-main{
+  grid-template-columns:minmax(0,1fr) minmax(260px,380px);
+  grid-template-areas:"title side" "lead lead";
+  align-items:end;
+}
+.hero:has(.ii-home-heading) .ii-home-heading{grid-area:title;align-self:end;min-width:0}
+.hero:has(.ii-home-heading) .hero-side{grid-area:side;align-self:end;min-width:0}
+.hero:has(.ii-home-heading) .ii-hero-lead{
+  position:static;
+  top:auto;
+  right:auto;
+  left:auto;
+  grid-area:lead;
+  width:auto;
+  max-width:78ch;
+  margin:22px 0 6px;
+  padding-top:16px;
+  border-top:1px solid rgba(243,238,230,.16);
+  color:rgba(243,238,230,.9);
+  font-size:16.5px;
+  line-height:1.5;
+  font-weight:400;
+  letter-spacing:0;
+  text-shadow:none;
+  background:transparent;
+  z-index:auto;
+}
+@media (max-width:900px){
+  .hero:has(.ii-home-heading){padding-top:50vh;min-height:max(640px,100svh)}
+  .hero:has(.ii-home-heading) .hero-main{
+    grid-template-columns:minmax(0,1fr);
+    grid-template-areas:"title" "lead" "side";
+    gap:18px;
+  }
+  .hero:has(.ii-home-heading) .ii-hero-lead{max-width:none;margin:4px 0 0;padding-top:12px}
+}
+@media (min-width:901px){
+  .hero:has(.ii-home-heading) .hero-main{align-self:end;grid-template-areas:"title side" "lead lead";transform:none !important}
+}
+
+/* One full-width Danny's Boutique screenshot, with no empty grid columns. */
+.ii-shots.ii-shots-1{grid-template-columns:minmax(0,1fr);max-width:1120px;margin-inline:auto}
+.ii-shots.ii-shots-1 figure{display:block}
+.ii-shots.ii-shots-1 img{width:100%;height:auto;object-fit:contain}
+@media (max-width:900px){
+  .ii-shots.ii-shots-1{grid-template-columns:minmax(0,1fr)}
+  .ii-shots.ii-shots-1 .ii-shot-desk{grid-column:auto}
+}
+
+/* Zürich expert page: Limmat photograph and the result-judged panel. */
+.policy-copy>section>figure.ii-expert-visual{max-width:none;margin-top:4px}
+.ii-expert-visual{border-radius:12px;overflow:hidden;border:1px solid rgba(243,238,230,.14);background:#0c0b0a;line-height:0}
+.ii-expert-visual img{display:block;width:100%;height:auto;max-width:none}
+.ii-expert-limmat{position:relative}
+.ii-expert-limmat img{filter:saturate(.48) brightness(.62) contrast(1.05)}
+.ii-expert-limmat::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(11,10,9,.1),rgba(11,10,9,.46))}
+.ii-expert-judge img{background:#0c0b0a}
